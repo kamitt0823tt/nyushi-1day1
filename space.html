@@ -2,7 +2,12 @@
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>空間図形｜高校入試 1日1題</title><style>
+<title>空間図形｜高校入試 1日1題</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+ onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+<style>
 :root{--navy:#182a69;--teal:#0e7c7b;--ink:#1a1a2e}
 *{box-sizing:border-box}
 body{margin:0;font-family:"Hiragino Kaku Gothic ProN","BIZ UDGothic","Noto Sans JP",sans-serif;color:var(--ink);background:#f4f6fb;line-height:1.8}
@@ -20,13 +25,13 @@ h2.genre .date{font-size:.9rem;color:#556;font-weight:normal;margin-left:10px}
 .statement{font-family:"Hiragino Mincho ProN","BIZ UDPMincho","Yu Mincho",serif;font-size:1.06rem}
 figure{text-align:center;margin:14px 0}
 figure svg{max-width:min(88%,420px);height:auto}
-.figline{stroke:#111;stroke-width:2}
-.figline.dashed{stroke-width:1.3;stroke-dasharray:5 4}
-.axis{stroke:#555;stroke-width:1}
-.rightangle{stroke:#111;stroke-width:1.2}
-.figdot{fill:#111}
-.figlabel{font-size:17px;font-weight:700;font-family:"Hiragino Kaku Gothic ProN",sans-serif}
+.figline{stroke:#111;stroke-width:2.2;stroke-linecap:round}
+.figline.dashed{stroke-width:1.4;stroke-dasharray:6 4}
+.axis{stroke:#111;stroke-width:1.4}
+.rightangle{stroke:#111;stroke-width:1.3}
+.figlabel{font-size:19px;font-family:"Times New Roman","Hiragino Mincho ProN",serif;fill:#111}
 .figlabel.italic{font-style:italic}
+.katex{font-size:1.08em}
 .subq{margin:14px 0}
 .subq .label{font-weight:700;color:var(--navy)}
 details{margin:6px 0 6px 1.4em;background:#eef2fb;border-radius:8px;padding:6px 12px}
@@ -47,7 +52,7 @@ footer{text-align:center;color:#889;font-size:.85rem;padding:20px}
 <nav><a href="index.html" class="">ホーム</a><a href="basics.html" class="">小問集合</a><a href="function.html" class="">関数</a><a href="word.html" class="">文章題・規則性</a><a href="space.html" class="current">空間図形</a><a href="geometry.html" class="">図形</a><a href="archive.html" class="">アーカイブ</a></nav>
 <main><div class="card"><h2 class="genre">空間図形<span class="date">12月7日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
-<div class="statement">図のような，△ABC を底面とする三角柱 ABC−DEF がある。AB＝4cm，AC＝3cm，∠BAC＝90°，AD＝6cm である。辺 BE 上に BP＝2cm となる点 P を，辺 CF 上に CQ＝2cm となる点 Q を，辺 AD 上に DR＝1cm となる点 R をとり，3点 P，Q，R を通る平面でこの三角柱を切断する。次の問いに答えよ。</div>
+<div class="statement">図のような$\triangle ABC$ を底面とする三角柱 $ABC-DEF$ がある。$AB=4\mathrm{cm},AC=3\mathrm{cm},\angle BAC=90^\circ,AD=6\mathrm{cm}$ である。辺 $BE$ 上に $BP=2\mathrm{cm}$ となる点 $P$ を，辺 $CF$ 上に $CQ=2\mathrm{cm}$ となる点 $Q$ を，辺 $AD$ 上に $DR=1\mathrm{cm}$ となる点 $R$ をとり$3$点 $P,Q,R$ を通る平面でこの三角柱を切断する。次の問いに答えよ。</div>
 <figure><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" role="img">
 <line x1="140" y1="255" x2="260" y2="255" class="figline"/>
 <line x1="260" y1="255" x2="104" y2="237" class="figline dashed"/>
@@ -61,36 +66,27 @@ footer{text-align:center;color:#889;font-size:.85rem;padding:20px}
 <line x1="260" y1="199" x2="104" y2="181" class="figline dashed"/>
 <line x1="104" y1="181" x2="140" y2="115" class="figline"/>
 <line x1="140" y1="115" x2="260" y2="199" class="figline"/>
-<circle cx="140" cy="255" r="2.6" class="figdot"/>
-<text x="127" y="272" class="figlabel">A</text>
-<circle cx="260" cy="255" r="2.6" class="figdot"/>
-<text x="273" y="270" class="figlabel">B</text>
-<circle cx="104" cy="237" r="2.6" class="figdot"/>
-<text x="90" y="248" class="figlabel">C</text>
-<circle cx="140" cy="87" r="2.6" class="figdot"/>
-<text x="127" y="80" class="figlabel">D</text>
-<circle cx="260" cy="87" r="2.6" class="figdot"/>
-<text x="273" y="80" class="figlabel">E</text>
-<circle cx="104" cy="69" r="2.6" class="figdot"/>
-<text x="91" y="61" class="figlabel">F</text>
-<circle cx="260" cy="199" r="2.6" class="figdot"/>
-<text x="275" y="203" class="figlabel">P</text>
-<circle cx="104" cy="181" r="2.6" class="figdot"/>
-<text x="89" y="184" class="figlabel">Q</text>
-<circle cx="140" cy="115" r="2.6" class="figdot"/>
-<text x="125" y="118" class="figlabel">R</text>
+<text x="127" y="272" class="figlabel" text-anchor="middle">A</text>
+<text x="273" y="270" class="figlabel" text-anchor="middle">B</text>
+<text x="90" y="248" class="figlabel" text-anchor="middle">C</text>
+<text x="127" y="80" class="figlabel" text-anchor="middle">D</text>
+<text x="273" y="80" class="figlabel" text-anchor="middle">E</text>
+<text x="91" y="61" class="figlabel" text-anchor="middle">F</text>
+<text x="275" y="203" class="figlabel" text-anchor="middle">P</text>
+<text x="89" y="184" class="figlabel" text-anchor="middle">Q</text>
+<text x="125" y="118" class="figlabel" text-anchor="middle">R</text>
 </svg></figure>
-<div class="subq"><span class="label">(1)</span> 三角柱 ABC−DEF の体積を求めよ。
-<details><summary>(1) ヒント</summary><div>三角柱の体積は，底面積×高さ。底面は直角三角形である。</div></details>
-<details><summary>(1) 解答</summary><div class="step">底面 △ABC は ∠A＝90° の直角三角形だから，面積は (<span class="frac"><span class="num">1</span><span class="den">2</span></span>)×4×3＝6cm²。</div><div class="step">三角柱の体積は 底面積×高さ＝6×6＝36cm³。</div><div class="final">答え：36cm³</div></details>
+<div class="subq"><span class="label">(1)</span> 三角柱 $ABC-DEF$ の体積を求めよ。
+<details><summary>(1) ヒント</summary><div>三角柱の体積は，底面積$\times$高さ。底面は直角三角形である。</div></details>
+<details><summary>(1) 解答</summary><div class="step">底面 $\triangle ABC$ は $\angle A=90^\circ$ の直角三角形だから，面積は $\frac{1}{2}\times 4\times 3=6\mathrm{\mathrm{cm}}^2$。</div><div class="step">三角柱の体積は 底面積$\times$高さ$=6\times 6=36\mathrm{\mathrm{cm}}^3$。</div><div class="final">答え：$36\mathrm{\mathrm{cm}}^3$</div></details>
 </div>
-<div class="subq"><span class="label">(2)</span> 線分 QR の長さを求めよ。
-<details><summary>(2) ヒント</summary><div>点 R から辺 CF に垂線を引くと，空間の中に直角三角形ができる。</div></details>
-<details><summary>(2) 解答</summary><div class="step">点 R から辺 CF に垂線を引き，その足を H とする。R は高さ5cm のところにあるから，H は辺 CF 上で C から5cm の点になる。</div><div class="step">RH は AC と平行で RH＝AC＝3cm。また QH＝5−2＝3cm。</div><div class="step">△RHQ は ∠H＝90° の直角三角形だから，三平方の定理より QR＝√(3²＋3²)＝√18＝3√2 cm。</div><div class="final">答え：3√2 cm</div></details>
+<div class="subq"><span class="label">(2)</span> 線分 $QR$ の長さを求めよ。
+<details><summary>(2) ヒント</summary><div>点 $R$ から辺 $CF$ に垂線を引くと，空間の中に直角三角形ができる。</div></details>
+<details><summary>(2) 解答</summary><div class="step">点 $R$ から辺 $CF$ に垂線を引き，その足を $H$ とする。$R$ は高さ$5\mathrm{cm}$ のところにあるから$H$ は辺 $CF$ 上で $C$ から$5\mathrm{cm}$ の点になる。</div><div class="step">$RH$ は $AC$ と平行で $RH=AC=3\mathrm{cm}$。また $QH=5-2=3\mathrm{cm}$。</div><div class="step">$\triangle RHQ$ は $\angle H=90^\circ$ の直角三角形だから，三平方の定理より $QR=\sqrt{3^2+3^2}=\sqrt{18}=3\sqrt{2} \mathrm{cm}$。</div><div class="final">答え：$3\sqrt{2} \mathrm{cm}$</div></details>
 </div>
-<div class="subq"><span class="label">(3)</span> 切断してできた2つの立体のうち，頂点 A を含む立体の体積を求めよ。
-<details><summary>(3) ヒント</summary><div>高さ2cm のところで底面に平行な平面で分けると，下の部分は三角柱，上の部分は四面体になる。</div></details>
-<details><summary>(3) 解答</summary><div class="step">辺 AD 上に，高さ2cm の点 A&#x27; をとる。求める立体を高さ2cm の平面で分けると，下の部分は底面 △ABC，高さ2cm の三角柱で，体積は 6×2＝12cm³。</div><div class="step">上の部分は，△A&#x27;PQ を底面とする四面体 A&#x27;PQR である。△A&#x27;PQ は △ABC と合同だから面積は6cm² で，頂点 R からの高さは 5−2＝3cm。体積は (<span class="frac"><span class="num">1</span><span class="den">3</span></span>)×6×3＝6cm³。</div><div class="step">合わせて 12＋6＝18cm³。</div><div class="final">答え：18cm³</div></details>
+<div class="subq"><span class="label">(3)</span> 切断してできた$2$つの立体のうち，頂点 $A$ を含む立体の体積を求めよ。
+<details><summary>(3) ヒント</summary><div>高さ$2\mathrm{cm}$ のところで底面に平行な平面で分けると，下の部分は三角柱，上の部分は四面体になる。</div></details>
+<details><summary>(3) 解答</summary><div class="step">辺 $AD$ 上に，高さ$2\mathrm{cm}$ の点 $A'$ をとる。求める立体を高さ$2\mathrm{cm}$ の平面で分けると，下の部分は底面 $\triangle ABC$，高さ$2\mathrm{cm}$ の三角柱で，体積は $6\times 2=12\mathrm{\mathrm{cm}}^3$。</div><div class="step">上の部分は$\triangle A'PQ$ を底面とする四面体 $A'PQR$ である。$\triangle A'PQ$ は $\triangle ABC$ と合同だから面積は$6\mathrm{\mathrm{cm}}^2$ で，頂点 $R$ からの高さは $5-2=3\mathrm{cm}$。体積は $\frac{1}{3}\times 6\times 3=6\mathrm{\mathrm{cm}}^3$。</div><div class="step">合わせて $12+6=18\mathrm{\mathrm{cm}}^3$。</div><div class="final">答え：$18\mathrm{\mathrm{cm}}^3$</div></details>
 </div>
 </div></main>
 <footer>毎日、5ジャンルから1題ずつ出題します</footer></body></html>
