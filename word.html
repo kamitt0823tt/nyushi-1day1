@@ -47,49 +47,28 @@ details .step{margin-left:.6em}
 .genre-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
 .genre-grid a{display:block;background:#fff;border:2px solid var(--navy);border-radius:10px;padding:18px;text-align:center;color:var(--navy);font-weight:700;font-size:1.1rem;text-decoration:none}
 footer{text-align:center;color:#889;font-size:.85rem;padding:20px}
+table.data{border-collapse:collapse;margin:14px auto;font-family:"Hiragino Mincho ProN","BIZ UDPMincho","Yu Mincho",serif}
+table.data caption{font-weight:700;color:var(--navy);margin-bottom:4px}
+table.data th,table.data td{border:1.5px solid #333;padding:4px 16px;text-align:center;font-size:1.05rem}
+table.data th{background:#eef2fb}
 </style></head>
 <body><header><h1>高校入試 1日1題</h1><div class="sub">数学｜小問集合・関数・文章題・規則性・空間図形・図形</div></header>
-<nav><a href="index.html?v=202612072229" class="">ホーム</a><a href="basics.html?v=202612072229" class="">小問集合</a><a href="function.html?v=202612072229" class="">関数</a><a href="word.html?v=202612072229" class="current">文章題・規則性</a><a href="space.html?v=202612072229" class="">空間図形</a><a href="geometry.html?v=202612072229" class="">図形</a><a href="archive.html?v=202612072229" class="">アーカイブ</a></nav>
-<main><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月7日の問題</span></h2>
+<nav><a href="index.html?v=202612072057" class="">ホーム</a><a href="basics.html?v=202612072057" class="">小問集合</a><a href="function.html?v=202612072057" class="">関数</a><a href="word.html?v=202612072057" class="current">文章題・規則性</a><a href="space.html?v=202612072057" class="">空間図形</a><a href="geometry.html?v=202612072057" class="">図形</a><a href="archive.html?v=202612072057" class="">アーカイブ</a></nav>
+<main><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月8日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
-<div class="statement">マッチ棒を使って，小さい正方形が縦横 $n$ 個ずつ並んだ $n\times n$ の格子を作る。$1\times 1$ のとき$4$本$2\times 2$ のとき$12$本$3\times 3$ のとき$24$本$4\times 4$ のとき$40$本のマッチ棒を使う。図は $3\times 3$ の格子である。次の問いに答えよ。</div>
-<figure><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" role="img">
-<line x1="60" y1="60" x2="120" y2="60" class="figline"/>
-<line x1="60" y1="60" x2="60" y2="120" class="figline"/>
-<line x1="120" y1="60" x2="180" y2="60" class="figline"/>
-<line x1="60" y1="120" x2="60" y2="180" class="figline"/>
-<line x1="180" y1="60" x2="240" y2="60" class="figline"/>
-<line x1="60" y1="180" x2="60" y2="240" class="figline"/>
-<line x1="60" y1="120" x2="120" y2="120" class="figline"/>
-<line x1="120" y1="60" x2="120" y2="120" class="figline"/>
-<line x1="120" y1="120" x2="180" y2="120" class="figline"/>
-<line x1="120" y1="120" x2="120" y2="180" class="figline"/>
-<line x1="180" y1="120" x2="240" y2="120" class="figline"/>
-<line x1="120" y1="180" x2="120" y2="240" class="figline"/>
-<line x1="60" y1="180" x2="120" y2="180" class="figline"/>
-<line x1="180" y1="60" x2="180" y2="120" class="figline"/>
-<line x1="120" y1="180" x2="180" y2="180" class="figline"/>
-<line x1="180" y1="120" x2="180" y2="180" class="figline"/>
-<line x1="180" y1="180" x2="240" y2="180" class="figline"/>
-<line x1="180" y1="180" x2="180" y2="240" class="figline"/>
-<line x1="60" y1="240" x2="120" y2="240" class="figline"/>
-<line x1="240" y1="60" x2="240" y2="120" class="figline"/>
-<line x1="120" y1="240" x2="180" y2="240" class="figline"/>
-<line x1="240" y1="120" x2="240" y2="180" class="figline"/>
-<line x1="180" y1="240" x2="240" y2="240" class="figline"/>
-<line x1="240" y1="180" x2="240" y2="240" class="figline"/>
-</svg></figure>
-<div class="subq"><span class="label">(1)</span> $5\times 5$ のとき，マッチ棒は何本必要か。
-<details><summary>(1) ヒント</summary><div>本数がいくつずつ増えていくか，増え方そのものの変化に注目する。</div></details>
-<details><summary>(1) 解答</summary><div class="step">本数は $4, 12, 24, 40$ と増え，増分は $8, 12, 16$。増分は$4$ずつ大きくなっている。</div><div class="step">次の増分は $20$ だから$5\times 5$ のときは $40+20=60$本。</div><div class="final">答え：$60$本</div></details>
+<div class="statement">下の表のように、$2$つの数の並び$A$、$B$がある。$n$番目の数を調べるとき、表の値は次のようになっている。</div>
+<table class="data"><caption>n番目の数</caption><tr><th>$n$</th><th>$1$</th><th>$2$</th><th>$3$</th><th>$4$</th><th>…</th></tr><tr><th>$A$</th><td>$4$</td><td>$7$</td><td>$12$</td><td>$19$</td><td>…</td></tr><tr><th>$B$</th><td>$5$</td><td>$9$</td><td>$13$</td><td>$17$</td><td>…</td></tr></table>
+<div class="subq"><span class="label">(1)</span> $A$、$B$の$5$番目の数をそれぞれ求めなさい。
+<details><summary>(1) ヒント</summary><div>$A$は隣り合う数の差がどう変わるか、$B$は差が一定かどうかを調べよう。</div></details>
+<details><summary>(1) 解答</summary><div class="step">$A$の差は、$7-4=3$、$12-7=5$、$19-12=7$と、$2$ずつ増えている。</div><div class="step">次の差は$9$だから、$A$の$5$番目は$19+9=28$である。</div><div class="step">$B$の差は常に$4$だから、$B$の$5$番目は$17+4=21$である。</div><div class="final">答え：$A$は$28$、$B$は$21$</div></details>
 </div>
-<div class="subq"><span class="label">(2)</span> $n\times n$ のときの本数を $n$ の式で表せ。また$10\times 10$ のときの本数を求めよ。
-<details><summary>(2) ヒント</summary><div>横向きのマッチ棒と縦向きのマッチ棒を分けて数える。$1$段に何本，それが何段あるか。</div></details>
-<details><summary>(2) 解答</summary><div class="step">横向きのマッチ棒は$1$段に $n$ 本あり，段は $(n+1)$ 段あるから $n(n+1)$ 本。</div><div class="step">縦向きも同じ数だけあるから $n(n+1)$ 本。合わせて $2n(n+1)$ 本。</div><div class="step">$n=10$ のとき $2\times 10\times 11=220$本。</div><div class="final">答え：$2n(n+1)$ 本$220$本</div></details>
+<div class="subq"><span class="label">(2)</span> $A$、$B$の$n$番目の数を、それぞれ$n$を用いて表しなさい。
+<details><summary>(2) ヒント</summary><div>$A$は$n^2$との差に、$B$は$4n$との差に注目しよう。</div></details>
+<details><summary>(2) 解答</summary><div class="step">$A$について、$n=1$、$2$、$3$、$4$のとき、$n^2$は$1$、$4$、$9$、$16$であり、$A$の値はそれより$3$大きい。</div><div class="step">したがって、$A$の$n$番目は$n^2+3$である。</div><div class="step">$B$は$4$ずつ増え、$n=1$のとき$5=4\times 1+1$だから、$B$の$n$番目は$4n+1$である。</div><div class="final">答え：$A:n^2+3$、$B:4n+1$</div></details>
 </div>
-<div class="subq"><span class="label">(3)</span> マッチ棒をちょうど$180$本使うとき$n$ の値を求めよ。
-<details><summary>(3) ヒント</summary><div>$(2)$ の式に$180$を代入すると$n$ の二次方程式になる。</div></details>
-<details><summary>(3) 解答</summary><div class="step">$2n(n+1)=180$ とおくと $n(n+1)=90$，つまり $n^2+n-90=0$。</div><div class="step">因数分解すると $(n+10)(n-9)=0$。$n>0$ だから $n=9$。</div><div class="final">答え：$n=9$</div></details>
+<div class="subq"><span class="label">(3)</span> $A$の数が$B$の数より$23$大きくなるのは、何番目か求めなさい。
+<details><summary>(3) ヒント</summary><div>$(2)$で求めた$2$つの式の差が$23$になる方程式を作ろう。</div></details>
+<details><summary>(3) 解答</summary><div class="step">$(2)$より、$n$番目について$(n^2+3)-(4n+1)=23$と表せる。</div><div class="step">整理すると$n^2-4n-21=0$となり、因数分解すると$(n-7)(n+3)=0$である。</div><div class="step">$n$は正の整数だから$n=7$である。実際、$A$は$7^2+3=52$、$B$は$4\times 7+1=29$で、差は$52-29=23$になる。</div><div class="final">答え：$7$番目</div></details>
 </div>
 </div></main>
 <footer>毎日、5ジャンルから1題ずつ出題します</footer></body></html>
