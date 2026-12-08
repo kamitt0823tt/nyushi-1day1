@@ -15,7 +15,7 @@ header{background:var(--navy);color:#fff;padding:22px 18px}
 header h1{margin:0;font-size:1.55rem;letter-spacing:.04em}
 header .sub{color:#c9d4f5;font-size:.92rem;margin-top:2px}
 nav{display:flex;flex-wrap:wrap;gap:8px;padding:12px 18px;background:#fff;border-bottom:1px solid #dde3f2;position:sticky;top:0;z-index:1000}
-nav a{color:var(--navy);text-decoration:none;border:1.5px solid var(--navy);border-radius:999px;padding:3px 14px;font-weight:700;font-size:.95rem}
+nav a{color:var(--navy);text-decoration:none;border:1.5px solid var(--navy);border-radius:999px;padding:3px 14px;font-weight:700;font-size:.95rem;white-space:nowrap}
 nav a.current{background:var(--navy);color:#fff}
 main{max-width:760px;margin:0 auto;padding:18px}
 .card{background:#fff;border-radius:10px;padding:20px 22px;box-shadow:0 1px 4px rgba(24,42,105,.08);margin-bottom:18px}
@@ -49,7 +49,7 @@ details.past{margin:18px 0;background:#fff;border:2px solid var(--navy);border-r
 details.past>summary{font-size:1.05rem}
 details.past-date{margin:10px 0;background:#eef2fb}
 .genre-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-.genre-grid a{display:block;background:#fff;border:2px solid var(--navy);border-radius:10px;padding:18px;text-align:center;color:var(--navy);font-weight:700;font-size:1.1rem;text-decoration:none}
+.genre-grid a{display:flex;align-items:center;justify-content:center;min-height:84px;background:#fff;border:2px solid var(--navy);border-radius:10px;padding:14px 10px;text-align:center;color:var(--navy);font-weight:700;font-size:1.1rem;line-height:1.4;text-decoration:none}
 footer{text-align:center;color:#889;font-size:.85rem;padding:20px}
 table.data{border-collapse:collapse;margin:14px auto;font-family:"Hiragino Mincho ProN","BIZ UDPMincho","Yu Mincho",serif}
 table.data caption{font-weight:700;color:var(--navy);margin-bottom:4px}
@@ -57,6 +57,6 @@ table.data th,table.data td{border:1.5px solid #333;padding:4px 16px;text-align:
 table.data th{background:#eef2fb}
 </style></head>
 <body><header><h1>高校入試 1日1題</h1><div class="sub">数学｜小問集合・関数・確率・文章題・規則性・空間図形・平面図形</div></header>
-<nav><a href="index.html?v=202612081125" class="">ホーム</a><a href="basics.html?v=202612081125" class="">小問集合</a><a href="function.html?v=202612081125" class="">関数</a><a href="probability.html?v=202612081125" class="">確率</a><a href="word.html?v=202612081125" class="">文章題・規則性</a><a href="space.html?v=202612081125" class="">空間図形</a><a href="geometry.html?v=202612081125" class="">平面図形</a></nav>
-<main><div class="card"><h2 class="genre">過去の問題</h2><p>過去の問題は、各ジャンルのページの「過去の問題」から日付を選んで開けます。</p><div class="genre-grid"><a href="basics.html?v=202612081125">小問集合</a><a href="function.html?v=202612081125">関数</a><a href="probability.html?v=202612081125">確率</a><a href="word.html?v=202612081125">文章題・規則性</a><a href="space.html?v=202612081125">空間図形</a><a href="geometry.html?v=202612081125">平面図形</a></div></div></main>
+<nav><a href="index.html?v=202612081132" class="">ホーム</a><a href="basics.html?v=202612081132" class="">小問集合</a><a href="function.html?v=202612081132" class="">関数</a><a href="probability.html?v=202612081132" class="">確率</a><a href="word.html?v=202612081132" class="">文章題・規則性</a><a href="space.html?v=202612081132" class="">空間図形</a><a href="geometry.html?v=202612081132" class="">平面図形</a></nav>
+<main><div class="card"><h2 class="genre">過去の問題</h2><p>過去の問題は、各ジャンルのページの「過去の問題」から日付を選んで開けます。</p><div class="genre-grid"><a href="basics.html?v=202612081132">小問集合</a><a href="function.html?v=202612081132">関数</a><a href="probability.html?v=202612081132">確率</a><a href="word.html?v=202612081132">文章題・<br>規則性</a><a href="space.html?v=202612081132">空間図形</a><a href="geometry.html?v=202612081132">平面図形</a></div></div></main>
 <footer>毎日、6ジャンルから1題ずつ出題します</footer></body></html>
