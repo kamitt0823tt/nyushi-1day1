@@ -57,32 +57,31 @@ table.data th,table.data td{border:1.5px solid #333;padding:4px 16px;text-align:
 table.data th{background:#eef2fb}
 </style></head>
 <body><header><h1>高校入試 1日1題</h1><div class="sub">数学｜小問集合・関数・確率・文章題・規則性・空間図形・平面図形</div></header>
-<nav><a href="index.html?v=202612081321" class="">ホーム</a><a href="basics.html?v=202612081321" class="">小問集合</a><a href="function.html?v=202612081321" class="">関数</a><a href="probability.html?v=202612081321" class="">確率</a><a href="word.html?v=202612081321" class="current">文章題・規則性</a><a href="space.html?v=202612081321" class="">空間図形</a><a href="geometry.html?v=202612081321" class="">平面図形</a></nav>
+<nav><a href="index.html?v=202612081323" class="">ホーム</a><a href="basics.html?v=202612081323" class="">小問集合</a><a href="function.html?v=202612081323" class="">関数</a><a href="probability.html?v=202612081323" class="">確率</a><a href="word.html?v=202612081323" class="current">文章題・規則性</a><a href="space.html?v=202612081323" class="">空間図形</a><a href="geometry.html?v=202612081323" class="">平面図形</a></nav>
 <main><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月9日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
-<div class="statement">マッチ棒を使って、図のように正方形を横に並べて作る。正方形が$1$個のときマッチ棒は$4$本、$2$個のとき$7$本、$3$個のとき$10$本必要である。次の問いに答えなさい。</div>
+<div class="statement">図のように、正三角形の各辺を等分し、辺に平行な線分を引いて、合同な小さい正三角形に分割する。$1$辺を$2$等分すると小さい正三角形は$4$個、$3$等分すると$9$個、$4$等分すると$16$個できる。次の問いに答えなさい。</div>
 <figure><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" role="img">
-<polyline points="15,125 49,125 49,159 15,159 15,125" class="figline" fill="none"/>
-<polyline points="70,125 104,125 104,159 70,159 70,125" class="figline" fill="none"/>
-<polyline points="104,125 138,125 138,159 104,159 104,125" class="figline" fill="none"/>
-<polyline points="160,125 194,125 194,159 160,159 160,125" class="figline" fill="none"/>
-<polyline points="194,125 228,125 228,159 194,159 194,125" class="figline" fill="none"/>
-<polyline points="228,125 262,125 262,159 228,159 228,125" class="figline" fill="none"/>
-<text x="32" y="183" class="figlabel italic" text-anchor="middle">1個</text>
-<text x="104" y="183" class="figlabel italic" text-anchor="middle">2個</text>
-<text x="211" y="183" class="figlabel italic" text-anchor="middle">3個</text>
+<polyline points="118.3,100.0 181.7,100.0" class="figline" fill="none"/>
+<polyline points="118.3,100.0 118.3,210.0" class="figline" fill="none"/>
+<polyline points="181.7,100.0 181.7,210.0" class="figline" fill="none"/>
+<polyline points="86.7,155.0 213.3,155.0" class="figline" fill="none"/>
+<polyline points="86.7,155.0 181.7,210.0" class="figline" fill="none"/>
+<polyline points="213.3,155.0 118.3,210.0" class="figline" fill="none"/>
+<polyline points="150,45 55,210 245,210 150,45" class="figline" fill="none"/>
+<text x="150" y="245" class="figlabel italic" text-anchor="middle">3等分した図</text>
 </svg></figure>
-<div class="subq"><span class="label">(1)</span> 正方形を$5$個作るとき、マッチ棒は何本必要か求めなさい。
-<details><summary>(1) ヒント</summary><div>正方形が$1$個増えるごとに、マッチ棒が何本増えるか調べよう。</div></details>
-<details><summary>(1) 解答</summary><div class="step">正方形が$1$個増えるごとに、隣の正方形と$1$辺を共有するので、マッチ棒は$3$本ずつ増える。</div><div class="step">$4$個のとき$13$本、$5$個のときは$13+3=16$本である。</div><div class="final">答え：$16$本</div></details>
+<div class="subq"><span class="label">(1)</span> $1$辺を$5$等分すると、小さい正三角形は何個できるか求めなさい。
+<details><summary>(1) ヒント</summary><div>等分数と個数の関係を、$2$等分・$3$等分・$4$等分の場合で調べよう。</div></details>
+<details><summary>(1) 解答</summary><div class="step">$2$等分で$4$個、$3$等分で$9$個、$4$等分で$16$個であり、個数は等分数の$2$乗になっている。</div><div class="step">$5$等分では $5^2=25$ だから、$25$個できる。</div><div class="final">答え：$25$個</div></details>
 </div>
-<div class="subq"><span class="label">(2)</span> 正方形を $n$ 個作るときに必要なマッチ棒の本数を、$n$ を用いて表しなさい。
-<details><summary>(2) ヒント</summary><div>最初の正方形に$4$本、増える分は$3$本ずつであることに注目しよう。</div></details>
-<details><summary>(2) 解答</summary><div class="step">$1$個目の正方形に$4$本必要で、$2$個目からは$1$個増えるごとに$3$本ずつ増える。</div><div class="step">必要な本数は $4+3(n-1)=3n+1$ だから、$3n+1$ 本である。</div><div class="final">答え：$3n+1$ 本</div></details>
+<div class="subq"><span class="label">(2)</span> $1$辺を $n$ 等分するとき、小さい正三角形の個数を、$n$ を用いて表しなさい。
+<details><summary>(2) ヒント</summary><div>$(1)$で見つけた、等分数の$2$乗という関係を使おう。</div></details>
+<details><summary>(2) 解答</summary><div class="step">等分数が$2$、$3$、$4$のとき個数はそれぞれ $2^2$、$3^2$、$4^2$ である。</div><div class="step">よって $n$ 等分のときの個数は $n^2$ 個である。</div><div class="final">答え：$n^2$ 個</div></details>
 </div>
-<div class="subq"><span class="label">(3)</span> マッチ棒が$100$本あるとき、正方形を何個作ることができるか求めなさい。ただし、マッチ棒は余らせないものとする。
+<div class="subq"><span class="label">(3)</span> 小さい正三角形が$100$個できるのは、$1$辺を何等分したときか求めなさい。
 <details><summary>(3) ヒント</summary><div>$(2)$の式が$100$になる方程式を解こう。</div></details>
-<details><summary>(3) 解答</summary><div class="step">$3n+1=100$ より $3n=99$、$n=33$ である。</div><div class="step">検算すると $3\times 33+1=100$ となり、マッチ棒は余らない。よって$33$個作ることができる。</div><div class="final">答え：$33$個</div></details>
+<details><summary>(3) 解答</summary><div class="step">$n^2=100$ より $n=\pm 10$ である。</div><div class="step">$n$ は正の整数だから $n=10$ で、$10$等分したときである。</div><div class="final">答え：$10$等分</div></details>
 </div>
 </div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月8日</summary><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月8日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
