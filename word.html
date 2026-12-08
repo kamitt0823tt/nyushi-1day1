@@ -60,34 +60,29 @@ table.data th{background:#eef2fb}
 <nav><a href="index.html?v=202612081321" class="">ホーム</a><a href="basics.html?v=202612081321" class="">小問集合</a><a href="function.html?v=202612081321" class="">関数</a><a href="probability.html?v=202612081321" class="">確率</a><a href="word.html?v=202612081321" class="current">文章題・規則性</a><a href="space.html?v=202612081321" class="">空間図形</a><a href="geometry.html?v=202612081321" class="">平面図形</a></nav>
 <main><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月9日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
-<div class="statement">正方形のタイルを図のように階段状に並べる。$1$段目には$1$枚、$2$段目には$3$枚、$3$段目には$6$枚、$4$段目には$10$枚のタイルが並んでいる。次の問いに答えなさい。</div>
+<div class="statement">マッチ棒を使って、図のように正方形を横に並べて作る。正方形が$1$個のときマッチ棒は$4$本、$2$個のとき$7$本、$3$個のとき$10$本必要である。次の問いに答えなさい。</div>
 <figure><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" role="img">
-<polyline points="55,217 93,217 93,255 55,255 55,217" class="figline" fill="none"/>
-<polyline points="93,217 131,217 131,255 93,255 93,217" class="figline" fill="none"/>
-<polyline points="93,179 131,179 131,217 93,217 93,179" class="figline" fill="none"/>
-<polyline points="131,217 169,217 169,255 131,255 131,217" class="figline" fill="none"/>
-<polyline points="131,179 169,179 169,217 131,217 131,179" class="figline" fill="none"/>
-<polyline points="131,141 169,141 169,179 131,179 131,141" class="figline" fill="none"/>
-<polyline points="169,217 207,217 207,255 169,255 169,217" class="figline" fill="none"/>
-<polyline points="169,179 207,179 207,217 169,217 169,179" class="figline" fill="none"/>
-<polyline points="169,141 207,141 207,179 169,179 169,141" class="figline" fill="none"/>
-<polyline points="169,103 207,103 207,141 169,141 169,103" class="figline" fill="none"/>
-<text x="74" y="282" class="figlabel italic" text-anchor="middle">1段目</text>
-<text x="112" y="282" class="figlabel italic" text-anchor="middle">2段目</text>
-<text x="150" y="282" class="figlabel italic" text-anchor="middle">3段目</text>
-<text x="188" y="282" class="figlabel italic" text-anchor="middle">4段目</text>
+<polyline points="15,125 49,125 49,159 15,159 15,125" class="figline" fill="none"/>
+<polyline points="70,125 104,125 104,159 70,159 70,125" class="figline" fill="none"/>
+<polyline points="104,125 138,125 138,159 104,159 104,125" class="figline" fill="none"/>
+<polyline points="160,125 194,125 194,159 160,159 160,125" class="figline" fill="none"/>
+<polyline points="194,125 228,125 228,159 194,159 194,125" class="figline" fill="none"/>
+<polyline points="228,125 262,125 262,159 228,159 228,125" class="figline" fill="none"/>
+<text x="32" y="183" class="figlabel italic" text-anchor="middle">1個</text>
+<text x="104" y="183" class="figlabel italic" text-anchor="middle">2個</text>
+<text x="211" y="183" class="figlabel italic" text-anchor="middle">3個</text>
 </svg></figure>
-<div class="subq"><span class="label">(1)</span> $5$段目に並ぶタイルは何枚か求めなさい。
-<details><summary>(1) ヒント</summary><div>段数が増えるごとに、何枚ずつ増えるか調べよう。</div></details>
-<details><summary>(1) 解答</summary><div class="step">増える枚数は $2$枚、$3$枚、$4$枚と$1$枚ずつ増えている。</div><div class="step">$5$段目では$4$段目より$5$枚増えるので、$10+5=15$枚である。</div><div class="final">答え：$15$枚</div></details>
+<div class="subq"><span class="label">(1)</span> 正方形を$5$個作るとき、マッチ棒は何本必要か求めなさい。
+<details><summary>(1) ヒント</summary><div>正方形が$1$個増えるごとに、マッチ棒が何本増えるか調べよう。</div></details>
+<details><summary>(1) 解答</summary><div class="step">正方形が$1$個増えるごとに、隣の正方形と$1$辺を共有するので、マッチ棒は$3$本ずつ増える。</div><div class="step">$4$個のとき$13$本、$5$個のときは$13+3=16$本である。</div><div class="final">答え：$16$本</div></details>
 </div>
-<div class="subq"><span class="label">(2)</span> $n$ 段目に並ぶタイルの枚数を、$n$ を用いて表しなさい。
-<details><summary>(2) ヒント</summary><div>$1+2+$…$+n$ の和として考えよう。</div></details>
-<details><summary>(2) 解答</summary><div class="step">$n$ 段目の枚数は $1+2+$…$+n$ である。</div><div class="step">この和は $n(n+1)/2$ だから、$n(n+1)/2$ 枚である。</div><div class="final">答え：$n(n+1)/2$ 枚</div></details>
+<div class="subq"><span class="label">(2)</span> 正方形を $n$ 個作るときに必要なマッチ棒の本数を、$n$ を用いて表しなさい。
+<details><summary>(2) ヒント</summary><div>最初の正方形に$4$本、増える分は$3$本ずつであることに注目しよう。</div></details>
+<details><summary>(2) 解答</summary><div class="step">$1$個目の正方形に$4$本必要で、$2$個目からは$1$個増えるごとに$3$本ずつ増える。</div><div class="step">必要な本数は $4+3(n-1)=3n+1$ だから、$3n+1$ 本である。</div><div class="final">答え：$3n+1$ 本</div></details>
 </div>
-<div class="subq"><span class="label">(3)</span> タイルが$78$枚並ぶのは何段目か求めなさい。
-<details><summary>(3) ヒント</summary><div>$(2)$の式が$78$になる二次方程式を解こう。</div></details>
-<details><summary>(3) 解答</summary><div class="step">$n(n+1)/2=78$ より $n^2+n-156=0$、すなわち $(n+13)(n-12)=0$ である。</div><div class="step">$n$ は正の整数だから $n=12$ で、$12$段目である。</div><div class="final">答え：$12$段目</div></details>
+<div class="subq"><span class="label">(3)</span> マッチ棒が$100$本あるとき、正方形を何個作ることができるか求めなさい。ただし、マッチ棒は余らせないものとする。
+<details><summary>(3) ヒント</summary><div>$(2)$の式が$100$になる方程式を解こう。</div></details>
+<details><summary>(3) 解答</summary><div class="step">$3n+1=100$ より $3n=99$、$n=33$ である。</div><div class="step">検算すると $3\times 33+1=100$ となり、マッチ棒は余らない。よって$33$個作ることができる。</div><div class="final">答え：$33$個</div></details>
 </div>
 </div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月8日</summary><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月8日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
