@@ -57,8 +57,36 @@ table.data th,table.data td{border:1.5px solid #333;padding:4px 16px;text-align:
 table.data th{background:#eef2fb}
 </style></head>
 <body><header><h1>高校入試 1日1題</h1><div class="sub">数学｜小問集合・関数・確率・文章題・規則性・空間図形・平面図形</div></header>
-<nav><a href="index.html?v=202612081132" class="">ホーム</a><a href="basics.html?v=202612081132" class="">小問集合</a><a href="function.html?v=202612081132" class="current">関数</a><a href="probability.html?v=202612081132" class="">確率</a><a href="word.html?v=202612081132" class="">文章題・規則性</a><a href="space.html?v=202612081132" class="">空間図形</a><a href="geometry.html?v=202612081132" class="">平面図形</a></nav>
-<main><div class="card"><h2 class="genre">関数<span class="date">12月8日の問題</span></h2>
+<nav><a href="index.html?v=202612081321" class="">ホーム</a><a href="basics.html?v=202612081321" class="">小問集合</a><a href="function.html?v=202612081321" class="current">関数</a><a href="probability.html?v=202612081321" class="">確率</a><a href="word.html?v=202612081321" class="">文章題・規則性</a><a href="space.html?v=202612081321" class="">空間図形</a><a href="geometry.html?v=202612081321" class="">平面図形</a></nav>
+<main><div class="card"><h2 class="genre">関数<span class="date">12月9日の問題</span></h2>
+<div class="src">オリジナル（大分県公立入試形式）</div>
+<div class="statement">図のように、放物線 $y=ax^2(a>0)$の上に$2$点 $A(-6,9),B$ があり、点 $B$ の $x$ 座標は $2$ である。直線 $AB$ と $x$ 軸との交点を $C$ とする。次の問いに答えなさい。</div>
+<figure><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" role="img">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#111"/></marker></defs>
+<line x1="4.0" y1="255" x2="294.0" y2="255" class="axis" marker-end="url(#arrow)"/>
+<line x1="160" y1="296.0" x2="160" y2="6.0" class="axis" marker-end="url(#arrow)"/>
+<text x="284.0" y="275" class="figlabel italic">x</text>
+<text x="170" y="18.0" class="figlabel italic">y</text>
+<polyline points="49.5,33.2 58.0,66.0 66.5,96.2 75.0,123.8 83.5,148.7 92.0,171.0 100.5,190.7 109.0,207.8 117.5,222.2 126.0,234.0 134.5,243.2 143.0,249.8 151.5,253.7 160.0,255.0 168.5,253.7 177.0,249.8 185.5,243.2 194.0,234.0 202.5,222.2 211.0,207.8 219.5,190.7 228.0,171.0" class="figline" fill="none"/>
+<polyline points="49.5,55.5 219.5,265.5" class="figline" fill="none"/>
+<text x="144" y="271" class="figlabel" text-anchor="middle">O</text>
+<text x="42" y="62" class="figlabel" text-anchor="middle">A</text>
+<text x="204" y="238" class="figlabel" text-anchor="middle">B</text>
+<text x="217" y="273" class="figlabel" text-anchor="middle">C</text>
+</svg></figure>
+<div class="subq"><span class="label">(1)</span> $a$ の値と、点 $B$ の座標を求めなさい。
+<details><summary>(1) ヒント</summary><div>点 $A$ の座標を $y=ax^2$ に代入しよう。</div></details>
+<details><summary>(1) 解答</summary><div class="step">点 $A(-6,9)$を代入すると $9=36a$ より $a=\frac{1}{4}$ である。</div><div class="step">点 $B$ の $x$ 座標は $2$ だから $y=\frac{1}{4}\times 2^2=1$ で、$B(2,1)$である。</div><div class="final">答え：$a=\frac{1}{4}$、$B(2,1)$</div></details>
+</div>
+<div class="subq"><span class="label">(2)</span> 直線 $AB$ の式と、点 $C$ の座標を求めなさい。
+<details><summary>(2) ヒント</summary><div>$2$点 $A$、$B$ から傾きを求めよう。</div></details>
+<details><summary>(2) 解答</summary><div class="step">傾きは $(1-9)\div (2-(-6))=-1$ である。</div><div class="step">直線 $AB$ の式を $y=-x+b$ とし、$B(2,1)$を代入すると $b=3$ で、$y=-x+3$ である。</div><div class="step">$x$ 軸との交点では $y=0$ だから $x=3$ で、$C(3,0)$である。</div><div class="final">答え：直線 $AB:y=-x+3$、$C(3,0)$</div></details>
+</div>
+<div class="subq"><span class="label">(3)</span> 点 $P$ は放物線上の点で、その $x$ 座標は $-6$ より大きく $2$ より小さい。点 $P$ を通って $y$ 軸に平行な直線と直線 $AB$ との交点を $Q$ とするとき、線分 $PQ$ の長さが最大になる点 $P$ の座標と、そのときの $PQ$ の長さを求めなさい。
+<details><summary>(3) ヒント</summary><div>点 $P$ の $x$ 座標を $t$ とし、$PQ$ を $t$ の二次式で表して平方完成しよう。</div></details>
+<details><summary>(3) 解答</summary><div class="step">$P(t,t^2/4)$、$Q(t,-t+3)$と表せる。</div><div class="step">$PQ=(-t+3)-t^2/4=-\frac{1}{4}t^2-t+3=-\frac{1}{4}(t+2)^2+4$ である。</div><div class="step">$-6<t<2$ の範囲で、$t=-2$ のとき $PQ$ は最大値 $4$ をとる。</div><div class="step">このとき $P$ の $y$ 座標は $(-2)^2/4=1$ だから、$P(-2,1)$である。</div><div class="final">答え：$P(-2,1)$、$PQ$ の最大値は $4$</div></details>
+</div>
+</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月8日</summary><div class="card"><h2 class="genre">関数<span class="date">12月8日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">放物線 $y=x^2$ と直線 $y=2x+3$ が$2$点 $A,B$ で交わっている。点 $A$ の $x$ 座標は $-1$，点 $B$ の $x$ 座標は $3$ である。原点を $O$ とする。座標がどちらも整数である点を格子点という。次の問いに答えよ。</div>
 <figure><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" role="img">
@@ -85,7 +113,8 @@ table.data th{background:#eef2fb}
 <details><summary>(3) ヒント</summary><div>$x$ 座標が整数のところで縦に切り，その $x$ について，放物線より上で直線より下にある整数 $y$ を数える。$x$ ごとに数えて合計する。</div></details>
 <details><summary>(3) 解答</summary><div class="step">内部の点は $-1<x<3$ を満たす。$x$ が整数なのは $x=0, 1, 2$ の場合だけを調べればよい。</div><div class="step">$x=0$ のとき，放物線の $y$ は $0$，直線の $y$ は $3$。内部は $0<y<3$ だから，整数 $y$ は $1, 2$ の$2$個。</div><div class="step">$x=1$ のとき，放物線の $y$ は $1$，直線の $y$ は $5$。内部は $1<y<5$ だから，整数 $y$ は $2, 3, 4$ の$3$個。</div><div class="step">$x=2$ のとき，放物線の $y$ は $4$，直線の $y$ は $7$。内部は $4<y<7$ だから，整数 $y$ は $5, 6$ の$2$個。</div><div class="step">合わせて $2+3+2=7$個。</div><div class="final">答え：$7$個</div></details>
 </div>
-</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月7日</summary><div class="card"><h2 class="genre">関数<span class="date">12月7日の問題</span></h2>
+</div></details>
+<details class="past-date"><summary>12月7日</summary><div class="card"><h2 class="genre">関数<span class="date">12月7日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">放物線 $y=\frac{1}{2}x^2$ 上に$2$点 $A(-2, 2),B(4, 8)$ がある。原点を $O$ とする。次の問いに答えよ。</div>
 <figure><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" role="img">
