@@ -31,6 +31,7 @@ figure svg{max-width:min(88%,420px);height:auto}
 .rightangle{stroke:#111;stroke-width:1.3}
 .figlabel{font-size:19px;font-family:"Times New Roman","Hiragino Mincho ProN",serif;fill:#111}
 .figlabel.italic{font-style:italic}
+.figlabel.invert{fill:#fff}
 .katex{font-size:1.08em}
 .subq{margin:14px 0}
 .subq .label{font-weight:700;color:var(--navy)}
@@ -44,6 +45,9 @@ details .step{margin-left:.6em}
 .system{display:inline-flex;align-items:center;vertical-align:middle;margin:0 .15em}
 .system .brace{font-size:2.1em;font-weight:200;line-height:1;transform:scaleY(1.15)}
 .system .sysrow{display:block;line-height:1.45;padding-left:.25em}
+details.past{margin:18px 0;background:#fff;border:2px solid var(--navy);border-radius:10px;padding:14px 18px}
+details.past>summary{font-size:1.05rem}
+details.past-date{margin:10px 0;background:#eef2fb}
 .genre-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
 .genre-grid a{display:block;background:#fff;border:2px solid var(--navy);border-radius:10px;padding:18px;text-align:center;color:var(--navy);font-weight:700;font-size:1.1rem;text-decoration:none}
 footer{text-align:center;color:#889;font-size:.85rem;padding:20px}
@@ -52,38 +56,63 @@ table.data caption{font-weight:700;color:var(--navy);margin-bottom:4px}
 table.data th,table.data td{border:1.5px solid #333;padding:4px 16px;text-align:center;font-size:1.05rem}
 table.data th{background:#eef2fb}
 </style></head>
-<body><header><h1>高校入試 1日1題</h1><div class="sub">数学｜小問集合・関数・文章題・規則性・空間図形・図形</div></header>
-<nav><a href="index.html?v=202612072057" class="">ホーム</a><a href="basics.html?v=202612072057" class="">小問集合</a><a href="function.html?v=202612072057" class="current">関数</a><a href="word.html?v=202612072057" class="">文章題・規則性</a><a href="space.html?v=202612072057" class="">空間図形</a><a href="geometry.html?v=202612072057" class="">図形</a><a href="archive.html?v=202612072057" class="">アーカイブ</a></nav>
+<body><header><h1>高校入試 1日1題</h1><div class="sub">数学｜小問集合・関数・文章題・規則性・空間図形・平面図形</div></header>
+<nav><a href="index.html?v=202612080342" class="">ホーム</a><a href="basics.html?v=202612080342" class="">小問集合</a><a href="function.html?v=202612080342" class="current">関数</a><a href="word.html?v=202612080342" class="">文章題・規則性</a><a href="space.html?v=202612080342" class="">空間図形</a><a href="geometry.html?v=202612080342" class="">平面図形</a></nav>
 <main><div class="card"><h2 class="genre">関数<span class="date">12月8日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
-<div class="statement">図のように、放物線 $y=ax^2(a>0)$の上に$2$点$A(-4,8),B$があり、点$B$の$x$座標は$2$である。直線$AB$を $l$ とし、$l$ と$y$軸との交点を$C$とする。次の問いに答えなさい。</div>
+<div class="statement">放物線 $y=x^2$ と直線 $y=2x+3$ が$2$点 $A,B$ で交わっている。点 $A$ の $x$ 座標は $-1$，点 $B$ の $x$ 座標は $3$ である。原点を $O$ とする。座標がどちらも整数である点を格子点という。次の問いに答えよ。</div>
 <figure><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" role="img">
 <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#111"/></marker></defs>
-<line x1="4.0" y1="255" x2="294.0" y2="255" class="axis" marker-end="url(#arrow)"/>
-<line x1="160" y1="296.0" x2="160" y2="6.0" class="axis" marker-end="url(#arrow)"/>
-<text x="284.0" y="275" class="figlabel italic">x</text>
-<text x="170" y="18.0" class="figlabel italic">y</text>
-<polyline points="52,12.0 58,38.2 64,63.0 70,86.2 76,108.0 82,128.2 88,147.0 94,164.2 100,180.0 106,194.2 112,207.0 118,218.2 124,228.0 130,236.2 136,243.0 142,248.2 148,252.0 154,254.2 160,255.0 166,254.2 172,252.0 178,248.2 184,243.0 190,236.2 196,228.0 202,218.2 208,207.0 214,194.2 220,180.0 226,164.2 232,147.0" class="figline" fill="none"/>
-<polyline points="49.6,48.6 227.2,226.2" class="figline" fill="none"/>
-<text x="144" y="271" class="figlabel" text-anchor="middle">O</text>
-<text x="48" y="59" class="figlabel" text-anchor="middle">A</text>
-<text x="218" y="211" class="figlabel" text-anchor="middle">B</text>
-<text x="170" y="157" class="figlabel" text-anchor="middle">C</text>
-<text x="288" y="248" class="figlabel italic">x</text>
-<text x="168" y="18" class="figlabel italic">y</text>
-<text x="235" y="232" class="figlabel italic">l</text>
+<line x1="4.0" y1="260" x2="294.0" y2="260" class="axis" marker-end="url(#arrow)"/>
+<line x1="110" y1="296.0" x2="110" y2="6.0" class="axis" marker-end="url(#arrow)"/>
+<text x="284.0" y="280" class="figlabel italic">x</text>
+<text x="120" y="18.0" class="figlabel italic">y</text>
+<polyline points="64,154.2 70,180 76,202.2 82,220.8 88,235.8 94,247.2 100,255 106,259.2 112,259.8 118,256.8 124,250.2 130,240 136,226.2 142,208.8 148,187.8 154,163.2 160,135 166,103.2 172,67.8" class="figline" fill="none"/>
+<polyline points="76,268 184,52" class="figline" fill="none"/>
+<text x="99" y="275" class="figlabel" text-anchor="middle">O</text>
+<text x="76" y="244" class="figlabel" text-anchor="middle">A</text>
+<text x="183" y="74" class="figlabel" text-anchor="middle">B</text>
 </svg></figure>
-<div class="subq"><span class="label">(1)</span> $a$の値と、点$B$の座標を求めなさい。
-<details><summary>(1) ヒント</summary><div>点$A$の座標を $y=ax^2$ に代入して$a$を求め、その式に点$B$の$x$座標を代入しよう。</div></details>
-<details><summary>(1) 解答</summary><div class="step">点$A(-4,8)$を $y=ax^2$ に代入すると、$8=a\times (-4)^2=16a$ となる。</div><div class="step">よって $a=\frac{8}{16}=\frac{1}{2}$ で、放物線の式は $y=\frac{1}{2}x^2$ である。</div><div class="step">点$B$の$x$座標は$2$だから、$y=\frac{1}{2}\times 2^2=2$ となり、点$B$の座標は$(2,2)$である。</div><div class="final">答え：$a=\frac{1}{2}$、点$B(2,2)$</div></details>
+<div class="subq"><span class="label">(1)</span> 点 $A$，点 $B$ の座標を求めよ。
+<details><summary>(1) ヒント</summary><div>$A,B$ は放物線 $y=x^2$ 上の点である。$x$ 座標を代入すれば $y$ 座標が決まる。直線の式でも検算できる。</div></details>
+<details><summary>(1) 解答</summary><div class="step">点 $A$ は $y=x^2$ 上の点で $x$ 座標が $-1$ だから$y=(-1)^2=1$。よって $A(-1, 1)$。</div><div class="step">点 $B$ は $y=x^2$ 上の点で $x$ 座標が $3$ だから$y=3^2=9$。よって $B(3, 9)$。</div><div class="step">検算$:$ 直線 $y=2x+3$ に代入すると$x=-1$ のとき $y=1,x=3$ のとき $y=9$ で，どちらの点も直線の上にもある。</div><div class="final">答え：$A(-1, 1),B(3, 9)$</div></details>
 </div>
-<div class="subq"><span class="label">(2)</span> 直線 $l$ の式を求めなさい。また、三角形$OAB$の面積を求めなさい。
-<details><summary>(2) ヒント</summary><div>$2$点$A,B$から直線の傾きを求めよう。面積は、点$C$で三角形$OAB$を$2$つの三角形に分けて考えるとよい。</div></details>
-<details><summary>(2) 解答</summary><div class="step">直線 $l$ の傾きは、$(2-8)\div$｛$2-(-4)$｝$=-6\div 6=-1$ である。</div><div class="step">直線 $l$ の式を $y=-x+b$ とし、点$A(-4,8)$を代入すると $8=4+b$ となり、$b=4$ である。よって $y=-x+4$ である。</div><div class="step">点$C$は$y$軸との交点だから $C(0,4)$で、$OC=4$ である。</div><div class="step">三角形$OAB$を$OC$で分けると、面積は $\frac{1}{2}\times 4\times 4+\frac{1}{2}\times 4\times 2=8+4=12$ である。</div><div class="final">答え：直線 $l:y=-x+4$、三角形$OAB$の面積は$12$</div></details>
+<div class="subq"><span class="label">(2)</span> 線分 $AB$ の長さを求めよ。また，線分 $AB$ 上にある格子点の個数を，点 $A,B$ も含めて求めよ。
+<details><summary>(2) ヒント</summary><div>長さは$A$ と $B$ の座標の差を$2$辺とする直角三角形で考える。格子点は，線分 $AB$ 上の点の $x$ 座標が整数になる場合を調べる。</div></details>
+<details><summary>(2) 解答</summary><div class="step">$A(-1, 1),B(3, 9)$ の座標の差は$x$ 方向に $3-(-1)=4,y$ 方向に $9-1=8$。三平方の定理より $AB=\sqrt{4^2+8^2}=\sqrt{80}=4\sqrt{5}$。</div><div class="step">線分 $AB$ 上の点は $y=2x+3(-1\le x\le 3)$を満たす。格子点では $x$ が整数だから$x=-1, 0, 1, 2, 3$ の$5$通りで，そのとき $y$ は $1, 3, 5, 7, 9$ といずれも整数になる。</div><div class="step">よって，線分 $AB$ 上の格子点は $(-1, 1),(0, 3),(1, 5),(2, 7),(3, 9)$ の$5$個。</div><div class="final">答え：$4\sqrt{5},5$個</div></details>
 </div>
-<div class="subq"><span class="label">(3)</span> 点$P$は放物線上の点で、その$x$座標は$-4$より大きく$2$より小さい。三角形$PAB$の面積が$\frac{15}{2}$であるとき、点$P$の座標をすべて求めなさい。
-<details><summary>(3) ヒント</summary><div>点$P$の$x$座標を$t$とし、点$P$を通って$y$軸に平行な直線と直線 $l$ との交点を$Q$として、線分$PQ$の長さで三角形$PAB$の面積を表そう。</div></details>
-<details><summary>(3) 解答</summary><div class="step">点$P$の$x$座標を$t$とすると、$P(t,\frac{1}{2}t^2)$と表せる。点$P$を通って$y$軸に平行な直線と直線 $l$ との交点を$Q$とすると、$Q(t,-t+4)$である。</div><div class="step">$-4<t<2$ のとき点$Q$は点$P$より上にあるので、$PQ=(-t+4)-\frac{1}{2}t^2=-\frac{1}{2}t^2-t+4$ である。</div><div class="step">三角形$PAB$は、線分$PQ$によって$2$つの三角形に分けられ、その面積は $\frac{1}{2}\times PQ\times$｛$t-(-4)$｝$+\frac{1}{2}\times PQ\times (2-t)=\frac{1}{2}\times PQ\times 6=3PQ$ である。</div><div class="step">面積が$\frac{15}{2}$だから、$3$｛$-\frac{1}{2}t^2-t+4$｝$=\frac{15}{2}$ となり、整理すると $t^2+2t-3=0$、すなわち$(t+3)(t-1)=0$ である。</div><div class="step">よって $t=-3,1$ で、どちらも$-4<t<2$を満たす。したがって点$P$の座標は$(-3,\frac{9}{2})$、$(1,\frac{1}{2})$である。</div><div class="final">答え：点$P(-3,\frac{9}{2})$、$(1,\frac{1}{2})$</div></details>
+<div class="subq"><span class="label">(3)</span> 放物線 $y=x^2$ と直線 $y=2x+3$ で囲まれた部分の内部にある格子点の個数を求めよ。ただし，囲まれた部分の周上にある点は数えないものとする。
+<details><summary>(3) ヒント</summary><div>$x$ 座標が整数のところで縦に切り，その $x$ について，放物線より上で直線より下にある整数 $y$ を数える。$x$ ごとに数えて合計する。</div></details>
+<details><summary>(3) 解答</summary><div class="step">内部の点は $-1<x<3$ を満たす。$x$ が整数なのは $x=0, 1, 2$ の場合だけを調べればよい。</div><div class="step">$x=0$ のとき，放物線の $y$ は $0$，直線の $y$ は $3$。内部は $0<y<3$ だから，整数 $y$ は $1, 2$ の$2$個。</div><div class="step">$x=1$ のとき，放物線の $y$ は $1$，直線の $y$ は $5$。内部は $1<y<5$ だから，整数 $y$ は $2, 3, 4$ の$3$個。</div><div class="step">$x=2$ のとき，放物線の $y$ は $4$，直線の $y$ は $7$。内部は $4<y<7$ だから，整数 $y$ は $5, 6$ の$2$個。</div><div class="step">合わせて $2+3+2=7$個。</div><div class="final">答え：$7$個</div></details>
 </div>
-</div></main>
+</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月7日</summary><div class="card"><h2 class="genre">関数<span class="date">12月7日の問題</span></h2>
+<div class="src">オリジナル（大分県公立入試形式）</div>
+<div class="statement">放物線 $y=\frac{1}{2}x^2$ 上に$2$点 $A(-2, 2),B(4, 8)$ がある。原点を $O$ とする。次の問いに答えよ。</div>
+<figure><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" role="img">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#111"/></marker></defs>
+<line x1="4.0" y1="250" x2="294.0" y2="250" class="axis" marker-end="url(#arrow)"/>
+<line x1="100" y1="296.0" x2="100" y2="6.0" class="axis" marker-end="url(#arrow)"/>
+<text x="284.0" y="270" class="figlabel italic">x</text>
+<text x="110" y="18.0" class="figlabel italic">y</text>
+<polyline points="1.6,48.3 8.8,76.7 16.0,103.0 23.2,127.1 30.4,149.1 37.6,168.9 44.8,186.5 52.0,202.0 59.2,215.3 66.4,226.5 73.6,235.5 80.8,242.3 88.0,247.0 95.2,249.5 102.4,249.9 109.6,248.1 116.8,244.1 124.0,238.0 131.2,229.7 138.4,219.3 145.6,206.7 152.8,191.9 160.0,175.0 167.2,155.9 174.4,134.7 181.6,111.3 188.8,85.7 196.0,58.0 203.2,28.1" class="figline" fill="none"/>
+<line x1="52" y1="202" x2="196" y2="58" class="figline"/>
+<line x1="100" y1="250" x2="52" y2="202" class="figline dashed"/>
+<line x1="100" y1="250" x2="196" y2="58" class="figline dashed"/>
+<text x="89" y="265" class="figlabel" text-anchor="middle">O</text>
+<text x="38" y="206" class="figlabel" text-anchor="middle">A</text>
+<text x="209" y="52" class="figlabel" text-anchor="middle">B</text>
+</svg></figure>
+<div class="subq"><span class="label">(1)</span> 直線 $AB$ の式を求めよ。
+<details><summary>(1) ヒント</summary><div>$2$点を通る直線は，まず座標の変化量から傾きを求め，次にどちらか一方の点の座標を代入して切片を求める。</div></details>
+<details><summary>(1) 解答</summary><div class="step">傾きは $(8-2)\div (4-(-2))=6\div 6=1$。直線の式を $y=x+b$ とおく。</div><div class="step">点 $A(-2, 2)$ を通るから$2=-2+b$ より $b=4$。</div><div class="step">よって，直線 $AB$ の式は $y=x+4$。</div><div class="final">答え：$y=x+4$</div></details>
+</div>
+<div class="subq"><span class="label">(2)</span> $\triangle OAB$ の面積を求めよ。
+<details><summary>(2) ヒント</summary><div>直線 $AB$ と $y$ 軸の交点で $\triangle OAB$ を$2$つの三角形に分けると，底辺を $y$ 軸上にそろえられる。</div></details>
+<details><summary>(2) 解答</summary><div class="step">$(1)$ より直線 $AB$ と $y$ 軸の交点は $(0, 4)$。この点を $C$ とする。</div><div class="step">$\triangle OAB=\triangle OCA+\triangle OCB$ と分けられる。$OC=4$ を底辺とみると，高さはそれぞれ $A,B$ の $x$ 座標の絶対値 $2,4$。</div><div class="step">$\triangle OCA=\frac{1}{2}\times 4\times 2=4,\triangle OCB=\frac{1}{2}\times 4\times 4=8$。よって $\triangle OAB=4+8=12$。</div><div class="final">答え：$12$</div></details>
+</div>
+<div class="subq"><span class="label">(3)</span> $A$ と $B$ の間にある放物線上の点 $P$ で$\triangle PAB$ の面積が $\frac{15}{2}$ になる点 $P$ の座標をすべて求めよ。
+<details><summary>(3) ヒント</summary><div>$P$ の $x$ 座標を $t$ と置く。$P$ を通り $AB$ に平行な直線を引くと$\triangle PAB$ の面積は$2$直線の切片の差で表せる。</div></details>
+<details><summary>(3) 解答</summary><div class="step">$P(t, \frac{1}{2}t^2)$ とおく$(-2<t<4)$。$P$ を通り $AB$ に平行な直線$($傾き$1)$の式は $y=x+(\frac{1}{2}t^2-t)$ で，切片は $\frac{1}{2}t^2-t$。</div><div class="step">底辺 $AB$ を共通にすると$\triangle PAB$ の面積は $\frac{1}{2}\times$$\left|\text{切片の差}\right|$$\times (B$ と $A$ の $x$ 座標の差$)=\frac{1}{2}\times |4-(\frac{1}{2}t^2-t)|\times 6=3|4-(\frac{1}{2}t^2-t)|$。</div><div class="step">これが $\frac{15}{2}$ だから $|4-(\frac{1}{2}t^2-t)|=\frac{5}{2}$。$\frac{1}{2}t^2-t=\frac{3}{2}$ のとき $t^2-2t-3=0,(t-3)(t+1)=0$ より $t=3, -1($どちらも $-2<t<4$ を満たす$)$。</div><div class="step">$\frac{1}{2}t^2-t=\frac{13}{2}$ のとき $t^2-2t-13=0$ より $t=1\pm \sqrt{14}$，これは $-2<t<4$ の範囲外なので不適。</div><div class="step">$t=-1$ のとき $y=\frac{1}{2},t=3$ のとき $y=\frac{9}{2}$。よって $P(-1, \frac{1}{2}),P(3, \frac{9}{2})$。</div><div class="final">答え：$P(-1, \frac{1}{2}),P(3, \frac{9}{2})$</div></details>
+</div>
+</div></details></details></main>
 <footer>毎日、5ジャンルから1題ずつ出題します</footer></body></html>
