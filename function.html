@@ -57,8 +57,35 @@ table.data th,table.data td{border:1.5px solid #333;padding:4px 16px;text-align:
 table.data th{background:#eef2fb}
 </style></head>
 <body><header><h1>高校入試 1日1題</h1><div class="sub">数学｜小問集合・関数・確率・文章題・規則性・空間図形・平面図形</div></header>
-<nav><a href="index.html?v=202612092059" class="">ホーム</a><a href="basics.html?v=202612092059" class="">小問集合</a><a href="function.html?v=202612092059" class="current">関数</a><a href="probability.html?v=202612092059" class="">確率</a><a href="word.html?v=202612092059" class="">文章題・規則性</a><a href="space.html?v=202612092059" class="">空間図形</a><a href="geometry.html?v=202612092059" class="">平面図形</a></nav>
-<main><div class="card"><h2 class="genre">関数<span class="date">12月10日の問題</span></h2>
+<nav><a href="index.html?v=202612102058" class="">ホーム</a><a href="basics.html?v=202612102058" class="">小問集合</a><a href="function.html?v=202612102058" class="current">関数</a><a href="probability.html?v=202612102058" class="">確率</a><a href="word.html?v=202612102058" class="">文章題・規則性</a><a href="space.html?v=202612102058" class="">空間図形</a><a href="geometry.html?v=202612102058" class="">平面図形</a></nav>
+<main><div class="card"><h2 class="genre">関数<span class="date">12月11日の問題</span></h2>
+<div class="src">オリジナル（大分県公立入試形式）</div>
+<div class="statement">図のように、放物線 $y=2x^2$ 上に$2$点 $A(2,8)$、$B(-1,2)$ がある。原点を $O$ とする。次の問いに答えなさい。</div>
+<figure><svg viewBox="0 0 340 300" xmlns="http://www.w3.org/2000/svg" role="img">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#111"/></marker></defs>
+<line x1="4.0" y1="250" x2="334.0" y2="250" class="axis" marker-end="url(#arrow)"/>
+<line x1="170" y1="296.0" x2="170" y2="6.0" class="axis" marker-end="url(#arrow)"/>
+<text x="324.0" y="270" class="figlabel italic">x</text>
+<text x="180" y="18.0" class="figlabel italic">y</text>
+<polyline points="115.0,8.0 120.0,50.0 125.0,88.0 130.0,122.0 135.0,152.0 140.0,178.0 145.0,200.0 150.0,218.0 155.0,232.0 160.0,242.0 165.0,248.0 170.0,250.0 175.0,248.0 180.0,242.0 185.0,232.0 190.0,218.0 195.0,200.0 200.0,178.0 205.0,152.0 210.0,122.0 215.0,88.0 220.0,50.0 225.0,8.0" class="figline" fill="none"/>
+<line x1="145" y1="200" x2="220" y2="50" class="figline"/>
+<text x="236" y="44" class="figlabel" text-anchor="middle">A</text>
+<text x="129" y="194" class="figlabel" text-anchor="middle">B</text>
+<text x="156" y="270" class="figlabel" text-anchor="middle">O</text>
+</svg></figure>
+<div class="subq"><span class="label">(1)</span> 直線 $AB$ の式を求めなさい。
+<details><summary>(1) ヒント</summary><div>直線の式を $y=mx+n$ として、$2$点の座標を代入しよう。</div></details>
+<details><summary>(1) 解答</summary><div class="step">傾きは $(8-2)/(2-(-1))=2$ である。</div><div class="step">$y=2x+n$ に $B(-1,2)$ を代入すると $2=-2+n$ より $n=4$ である。</div><div class="step">よって直線 $AB$ の式は $y=2x+4$ である。</div><div class="final">答え：$y=2x+4$</div></details>
+</div>
+<div class="subq"><span class="label">(2)</span> $\triangle OAB$ の面積を求めなさい。
+<details><summary>(2) ヒント</summary><div>直線 $AB$ と $x$ 軸との交点を底辺の端に使おう。</div></details>
+<details><summary>(2) 解答</summary><div class="step">直線 $AB$ と $x$ 軸との交点を $C$ とすると、$0=2x+4$ より $C(-2,0)$ である。</div><div class="step">$\triangle OAB$ の面積は、底辺 $OC=2$ に対する$2$つの三角形の面積の和で、$\frac{1}{2}\times 2\times 2+\frac{1}{2}\times 2\times 8=2+8=10$ である。</div><div class="final">答え：$10$</div></details>
+</div>
+<div class="subq"><span class="label">(3)</span> 点 $P$ は放物線 $y=2x^2$ 上にあり、その $x$ 座標は $-1$ より大きく $2$ より小さい。$\triangle PAB$ の面積が $\frac{9}{2}$ になるとき、点 $P$ の座標をすべて求めなさい。
+<details><summary>(3) ヒント</summary><div>$P$ の $x$ 座標を $t$ とし、直線 $AB$ と同じ $x$ 座標をもつ点との縦の長さで面積を表そう。</div></details>
+<details><summary>(3) 解答</summary><div class="step">$P(t,2t^2)$ とし、直線 $AB$ 上で $x$ 座標が $t$ の点を $Q$ とすると $Q(t,2t+4)$ である。</div><div class="step">$-1<t<2$ では $Q$ は $P$ より上にあるので、$PQ=(2t+4)-2t^2$ である。</div><div class="step">$A$ と $B$ の $x$ 座標の差は $3$ なので、$\triangle PAB$ の面積は $\frac{1}{2}\times 3\times PQ=\frac{3}{2}(-2t^2+2t+4)$ である。</div><div class="step">これが $\frac{9}{2}$ なので $-2t^2+2t+4=3$、すなわち $2t^2-2t-1=0$ である。</div><div class="step">解の公式より $t=(1\pm \sqrt{3})/2$ で、どちらも $-1<t<2$ を満たす。</div><div class="step">$y=2t^2$ に代入すると、$t=(1+\sqrt{3})/2$ のとき $y=2+\sqrt{3}$、$t=(1-\sqrt{3})/2$ のとき $y=2-\sqrt{3}$ である。</div><div class="final">答え：$P((1+\sqrt{3})/2,2+\sqrt{3})$、$P((1-\sqrt{3})/2,2-\sqrt{3})$</div></details>
+</div>
+</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月10日</summary><div class="card"><h2 class="genre">関数<span class="date">12月10日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">図のように、放物線 $y=\frac{1}{3}x^2$ 上に$2$点 $A(-3,3)$、$B(6,12)$ がある。直線 $AB$ と $x$ 軸との交点を $C$ とする。次の問いに答えなさい。</div>
 <figure><svg viewBox="0 0 340 300" xmlns="http://www.w3.org/2000/svg" role="img">
@@ -84,7 +111,8 @@ table.data th{background:#eef2fb}
 <details><summary>(3) ヒント</summary><div>点 $A$ を $x$ 軸について対称移動した点を考えよう。</div></details>
 <details><summary>(3) 解答</summary><div class="step">点 $A(-3,3)$ を $x$ 軸について対称移動した点を $A'$ とすると $A'(-3,-3)$ で、$AP=A'P$ である。</div><div class="step">$AP+BP=A'P+BP$ は、$P$ が線分 $A'B$ 上にあるとき最小になる。</div><div class="step">直線 $A'B$ の式は $y=\frac{5}{3}x+2$ で、$y=0$ のとき $x=-\frac{6}{5}$ だから $P(-\frac{6}{5},0)$ である。</div><div class="step">最小値は $A'B=\sqrt{9^2+15^2}=\sqrt{306}=3\sqrt{34}$ である。</div><div class="final">答え：$P(-\frac{6}{5},0)$、最小値 $3\sqrt{34}$</div></details>
 </div>
-</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月9日</summary><div class="card"><h2 class="genre">関数<span class="date">12月9日の問題</span></h2>
+</div></details>
+<details class="past-date"><summary>12月9日</summary><div class="card"><h2 class="genre">関数<span class="date">12月9日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">図のように、放物線 $y=ax^2(a>0)$の上に$2$点 $A(-6,9),B$ があり、点 $B$ の $x$ 座標は $2$ である。直線 $AB$ と $x$ 軸との交点を $C$ とする。次の問いに答えなさい。</div>
 <figure><svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" role="img">
