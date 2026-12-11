@@ -57,8 +57,38 @@ table.data th,table.data td{border:1.5px solid #333;padding:4px 16px;text-align:
 table.data th{background:#eef2fb}
 </style></head>
 <body><header><h1>高校入試 1日1題</h1><div class="sub">数学｜小問集合・関数・確率・文章題・規則性・空間図形・平面図形</div></header>
-<nav><a href="index.html?v=202612102216" class="">ホーム</a><a href="basics.html?v=202612102216" class="">小問集合</a><a href="function.html?v=202612102216" class="current">関数</a><a href="probability.html?v=202612102216" class="">確率</a><a href="word.html?v=202612102216" class="">文章題・規則性</a><a href="space.html?v=202612102216" class="">空間図形</a><a href="geometry.html?v=202612102216" class="">平面図形</a></nav>
-<main><div class="card"><h2 class="genre">関数<span class="date">12月11日の問題</span></h2>
+<nav><a href="index.html?v=202612112100" class="">ホーム</a><a href="basics.html?v=202612112100" class="">小問集合</a><a href="function.html?v=202612112100" class="current">関数</a><a href="probability.html?v=202612112100" class="">確率</a><a href="word.html?v=202612112100" class="">文章題・規則性</a><a href="space.html?v=202612112100" class="">空間図形</a><a href="geometry.html?v=202612112100" class="">平面図形</a></nav>
+<main><div class="card"><h2 class="genre">関数<span class="date">12月12日の問題</span></h2>
+<div class="src">オリジナル（大分県公立入試形式）</div>
+<div class="statement">図のように、直線 $l:y=-x+8$ と直線 $m:y=\frac{1}{2}x+2$ がある。直線 $l$ と $x$ 軸との交点を $B$、直線 $m$ と $x$ 軸との交点を $A$、直線 $l$ と直線 $m$ との交点を $P$ とする。原点を $O$ とする。次の問いに答えなさい。</div>
+<figure><svg viewBox="0 0 340 300" xmlns="http://www.w3.org/2000/svg" role="img">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#111"/></marker></defs>
+<line x1="4.0" y1="240" x2="334.0" y2="240" class="axis" marker-end="url(#arrow)"/>
+<line x1="140" y1="296.0" x2="140" y2="6.0" class="axis" marker-end="url(#arrow)"/>
+<text x="324.0" y="260" class="figlabel italic">x</text>
+<text x="150" y="18.0" class="figlabel italic">y</text>
+<polyline points="122,78 302,258" class="figline" fill="none"/>
+<polyline points="50,249.0 266,141.0" class="figline" fill="none"/>
+<text x="68" y="264" class="figlabel" text-anchor="middle">A</text>
+<text x="284" y="264" class="figlabel" text-anchor="middle">B</text>
+<text x="230" y="154" class="figlabel" text-anchor="middle">P</text>
+<text x="126" y="262" class="figlabel" text-anchor="middle">O</text>
+<text x="112" y="74" class="figlabel italic" text-anchor="middle">l</text>
+<text x="262" y="132" class="figlabel italic" text-anchor="middle">m</text>
+</svg></figure>
+<div class="subq"><span class="label">(1)</span> 点 $A$、点 $B$、点 $P$ の座標をそれぞれ求めなさい。
+<details><summary>(1) ヒント</summary><div>$x$ 軸との交点では $y=0$、交点 $P$ では$2$つの式の右辺が等しい。</div></details>
+<details><summary>(1) 解答</summary><div class="step">直線 $m$ で $y=0$ とすると $\frac{1}{2}x+2=0$ より $x=-4$ である。</div><div class="step">直線 $l$ で $y=0$ とすると $-x+8=0$ より $x=8$ である。</div><div class="step">$-x+8=\frac{1}{2}x+2$ より $\frac{3}{2}x=6$、$x=4$ である。このとき $y=-4+8=4$ である。</div><div class="final">答え：$A(-4,0),B(8,0),P(4,4)$</div></details>
+</div>
+<div class="subq"><span class="label">(2)</span> 線分 $AP$ の長さと、$\triangle ABP$ の面積をそれぞれ求めなさい。
+<details><summary>(2) ヒント</summary><div>$AB$ を底辺とみると、高さは点 $P$ の $y$ 座標である。</div></details>
+<details><summary>(2) 解答</summary><div class="step">$A(-4,0)$、$P(4,4)$ より、$AP=√((4-(-4))^2+4^2)=\sqrt{80}=4\sqrt{5}$ である。</div><div class="step">$AB=8-(-4)=12$ で、点 $P$ から $x$ 軸までの距離は $4$ である。</div><div class="step">よって $\triangle ABP$ の面積は $\frac{1}{2}\times 12\times 4=24$ である。</div><div class="final">答え：$AP=4\sqrt{5},\triangle ABP$ の面積は $24$</div></details>
+</div>
+<div class="subq"><span class="label">(3)</span> 原点 $O$ を通り、$\triangle ABP$ の面積を$2$等分する直線の式を求めなさい。
+<details><summary>(3) ヒント</summary><div>その直線と辺 $PB$ との交点を $Q$ とし、$\triangle OQB$ の面積が全体の半分になることから点 $Q$ を求めよう。</div></details>
+<details><summary>(3) 解答</summary><div class="step">点 $O$ は辺 $AB$ 上にある。面積を$2$等分する直線が辺 $PA$ と交わるとすると、交点の $y$ 座標は $4$ 以下であるから、点 $O$ と辺 $PA$ の一部で囲まれる三角形の面積は $\frac{1}{2}\times 4\times 4=8$ 以下となり、全体の半分の $12$ にはならない。よって、この直線は辺 $PB$ と交わる。</div><div class="step">求める直線と辺 $PB$ との交点を $Q$ とする。$\triangle ABP$ の面積は $24$ なので、$\triangle OQB$ の面積は $12$ である。</div><div class="step">$OB=8$ であるから、点 $Q$ の $y$ 座標を $h$ とすると $\frac{1}{2}\times 8\times h=12$ より $h=3$ である。</div><div class="step">点 $Q$ は直線 $l$ 上にあるので、$3=-x+8$ より $x=5$ である。よって $Q(5,3)$ である。</div><div class="step">原点 $O$ と点 $Q(5,3)$ を通る直線は $y=\frac{3}{5}x$ である。</div><div class="final">答え：$y=\frac{3}{5}x$</div></details>
+</div>
+</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月11日</summary><div class="card"><h2 class="genre">関数<span class="date">12月11日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">図のように、放物線 $y=2x^2$ 上に$2$点 $A(2,8)$、$B(-1,2)$ がある。原点を $O$ とする。次の問いに答えなさい。</div>
 <figure><svg viewBox="0 0 340 300" xmlns="http://www.w3.org/2000/svg" role="img">
@@ -85,7 +115,8 @@ table.data th{background:#eef2fb}
 <details><summary>(3) ヒント</summary><div>$P$ の $x$ 座標を $t$ とし、直線 $AB$ と同じ $x$ 座標をもつ点との縦の長さで面積を表そう。</div></details>
 <details><summary>(3) 解答</summary><div class="step">$P(t,2t^2)$ とし、直線 $AB$ 上で $x$ 座標が $t$ の点を $Q$ とすると $Q(t,2t+4)$ である。</div><div class="step">$-1<t<2$ では $Q$ は $P$ より上にあるので、$PQ=(2t+4)-2t^2$ である。</div><div class="step">$A$ と $B$ の $x$ 座標の差は $3$ なので、$\triangle PAB$ の面積は $\frac{1}{2}\times 3\times PQ=\frac{3}{2}(-2t^2+2t+4)$ である。</div><div class="step">これが $\frac{9}{2}$ なので $-2t^2+2t+4=3$、すなわち $2t^2-2t-1=0$ である。</div><div class="step">解の公式より $t=(1\pm \sqrt{3})/2$ で、どちらも $-1<t<2$ を満たす。</div><div class="step">$y=2t^2$ に代入すると、$t=(1+\sqrt{3})/2$ のとき $y=2+\sqrt{3}$、$t=(1-\sqrt{3})/2$ のとき $y=2-\sqrt{3}$ である。</div><div class="final">答え：$P((1+\sqrt{3})/2,2+\sqrt{3})$、$P((1-\sqrt{3})/2,2-\sqrt{3})$</div></details>
 </div>
-</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月10日</summary><div class="card"><h2 class="genre">関数<span class="date">12月10日の問題</span></h2>
+</div></details>
+<details class="past-date"><summary>12月10日</summary><div class="card"><h2 class="genre">関数<span class="date">12月10日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">図のように、放物線 $y=\frac{1}{3}x^2$ 上に$2$点 $A(-3,3)$、$B(6,12)$ がある。直線 $AB$ と $x$ 軸との交点を $C$ とする。次の問いに答えなさい。</div>
 <figure><svg viewBox="0 0 340 300" xmlns="http://www.w3.org/2000/svg" role="img">
