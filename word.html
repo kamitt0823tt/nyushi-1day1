@@ -57,8 +57,30 @@ table.data th,table.data td{border:1.5px solid #333;padding:4px 16px;text-align:
 table.data th{background:#eef2fb}
 </style></head>
 <body><header><h1>高校入試 1日1題</h1><div class="sub">数学｜小問集合・関数・確率・文章題・規則性・空間図形・平面図形</div></header>
-<nav><a href="index.html?v=202612122102" class="">ホーム</a><a href="basics.html?v=202612122102" class="">小問集合</a><a href="function.html?v=202612122102" class="">関数</a><a href="probability.html?v=202612122102" class="">確率</a><a href="word.html?v=202612122102" class="current">文章題・規則性</a><a href="space.html?v=202612122102" class="">空間図形</a><a href="geometry.html?v=202612122102" class="">平面図形</a></nav>
-<main><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月13日の問題</span></h2>
+<nav><a href="index.html?v=202612132102" class="">ホーム</a><a href="basics.html?v=202612132102" class="">小問集合</a><a href="function.html?v=202612132102" class="">関数</a><a href="probability.html?v=202612132102" class="">確率</a><a href="word.html?v=202612132102" class="current">文章題・規則性</a><a href="space.html?v=202612132102" class="">空間図形</a><a href="geometry.html?v=202612132102" class="">平面図形</a></nav>
+<main><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月14日の問題</span></h2>
+<div class="src">オリジナル（大分県公立入試形式）</div>
+<div class="statement">円の内部に直線を引いて、円をいくつかの部分に分ける。直線は、円と$2$点で交わるように引き、どの$2$本の直線も円の内部で交わり、$3$本以上の直線が$1$点で交わることはないものとする。図は直線を$4$本引いた場合である。次の問いに答えなさい。</div>
+<figure><svg viewBox="0 0 330 300" xmlns="http://www.w3.org/2000/svg" role="img">
+<polyline points="280.0,150.0 279.6,160.0 278.3,170.0 276.1,179.8 273.1,189.3 269.2,198.6 264.6,207.5 259.2,216.0 253.1,223.9 246.3,231.3 238.9,238.1 231.0,244.2 222.5,249.6 213.6,254.2 204.3,258.1 194.8,261.1 185.0,263.3 175.0,264.6 165.0,265.0 155.0,264.6 145.0,263.3 135.2,261.1 125.7,258.1 116.4,254.2 107.5,249.6 99.0,244.2 91.1,238.1 83.7,231.3 76.9,223.9 70.8,216.0 65.4,207.5 60.8,198.6 56.9,189.3 53.9,179.8 51.7,170.0 50.4,160.0 50.0,150.0 50.4,140.0 51.7,130.0 53.9,120.2 56.9,110.7 60.8,101.4 65.4,92.5 70.8,84.0 76.9,76.1 83.7,68.7 91.1,61.9 99.0,55.8 107.5,50.4 116.4,45.8 125.7,41.9 135.2,38.9 145.0,36.7 155.0,35.4 165.0,35.0 175.0,35.4 185.0,36.7 194.8,38.9 204.3,41.9 213.6,45.8 222.5,50.4 231.0,55.8 238.9,61.9 246.3,68.7 253.1,76.1 259.2,84.0 264.6,92.5 269.2,101.4 273.1,110.7 276.1,120.2 278.3,130.0 279.6,140.0 280.0,150.0" class="figline" fill="none"/>
+<line x1="222.5" y1="50.4" x2="50.0" y2="150.0" class="figline"/>
+<line x1="204.3" y1="41.9" x2="204.3" y2="258.1" class="figline"/>
+<line x1="83.7" y1="68.7" x2="231.0" y2="244.2" class="figline"/>
+<line x1="51.7" y1="130.0" x2="278.3" y2="170.0" class="figline"/>
+</svg></figure>
+<div class="subq"><span class="label">(1)</span> 直線を$4$本引いたとき、円は何個の部分に分けられるか求めなさい。
+<details><summary>(1) ヒント</summary><div>直線を$1$本ずつ増やしたとき、部分の数がいくつ増えるか考えよう。</div></details>
+<details><summary>(1) 解答</summary><div class="step">直線が$0$本のとき$1$個、$1$本のとき$2$個、$2$本のとき$4$個、$3$本のとき$7$個に分けられる。</div><div class="step">$4$本目を引くと、すでに引かれた$3$本と円の内部で交わり、新しい直線は$4$つの部分に分かれるので、分けられる部分は$4$個増える。</div><div class="step">よって $7+4=11$ 個である。</div><div class="final">答え：$11$個</div></details>
+</div>
+<div class="subq"><span class="label">(2)</span> 直線を $n$ 本引いたとき、円が分けられる部分の個数を $n$ の式で表しなさい。
+<details><summary>(2) ヒント</summary><div>$k$ 本目を引くとき、部分は $k$ 個増える。$1+(1+2+$…$+n)$ を計算しよう。</div></details>
+<details><summary>(2) 解答</summary><div class="step">$k$ 本目を引くと、すでに引かれた $k-1$ 本と円の内部で交わり、新しい直線は $k$ 個の部分に分かれるので、円の部分は $k$ 個増える。</div><div class="step">よって $n$ 本引いたときの個数は $1+(1+2+$…$+n)=1+n(n+1)/2$ である。</div><div class="step">整理すると $(n^2+n+2)/2$ 個である。</div><div class="final">答え：$(n^2+n+2)/2$ 個</div></details>
+</div>
+<div class="subq"><span class="label">(3)</span> 円が$56$個の部分に分けられるとき、引いた直線の本数を求めなさい。
+<details><summary>(3) ヒント</summary><div>$(2)$ の式が $56$ になるような $n$ を求めよう。</div></details>
+<details><summary>(3) 解答</summary><div class="step">$(n^2+n+2)/2=56$ より $n^2+n-110=0$ である。</div><div class="step">$(n+11)(n-10)=0$ より $n=10$ または $n=-11$ である。</div><div class="step">$n$ は正の整数であるから、直線は$10$本である。</div><div class="final">答え：$10$本</div></details>
+</div>
+</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月13日</summary><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月13日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">図のように、中心に●を$1$個置き、その周りを正六角形の形に●で囲むことをくり返す。中心の周りを $n$ 重に囲んだとき、図は $n=2$ の場合である。次の問いに答えなさい。</div>
 <div class="subq"><span class="label">(1)</span> $n=3$ のとき、●は全部で何個あるか求めなさい。
@@ -73,7 +95,8 @@ table.data th{background:#eef2fb}
 <details><summary>(3) ヒント</summary><div>$(2)$の式を使って二次方程式を立てよう。</div></details>
 <details><summary>(3) 解答</summary><div class="step">$3n^2+3n+1=271$ より $n^2+n-90=0$ である。</div><div class="step">因数分解すると $(n-9)(n+10)=0$ より、$n=9$ または $n=-10$ である。</div><div class="step">$n$ は正の整数であるから $n=9$ である。</div><div class="final">答え：$n=9$</div></details>
 </div>
-</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月12日</summary><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月12日の問題</span></h2>
+</div></details>
+<details class="past-date"><summary>12月12日</summary><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月12日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">図は正五角形 $ABCDE$ と、そのすべての対角線をかいたものである。多角形の対角線の本数について、次の問いに答えなさい。</div>
 <figure><svg viewBox="0 0 320 290" xmlns="http://www.w3.org/2000/svg" role="img">
