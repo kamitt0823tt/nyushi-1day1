@@ -57,8 +57,38 @@ table.data th,table.data td{border:1.5px solid #333;padding:4px 16px;text-align:
 table.data th{background:#eef2fb}
 </style></head>
 <body><header><h1>高校入試 1日1題</h1><div class="sub">数学｜小問集合・関数・確率・文章題・規則性・空間図形・平面図形</div></header>
-<nav><a href="index.html?v=202612142104" class="">ホーム</a><a href="basics.html?v=202612142104" class="">小問集合</a><a href="function.html?v=202612142104" class="current">関数</a><a href="probability.html?v=202612142104" class="">確率</a><a href="word.html?v=202612142104" class="">文章題・規則性</a><a href="space.html?v=202612142104" class="">空間図形</a><a href="geometry.html?v=202612142104" class="">平面図形</a></nav>
-<main><div class="card"><h2 class="genre">関数<span class="date">12月15日の問題</span></h2>
+<nav><a href="index.html?v=202612152104" class="">ホーム</a><a href="basics.html?v=202612152104" class="">小問集合</a><a href="function.html?v=202612152104" class="current">関数</a><a href="probability.html?v=202612152104" class="">確率</a><a href="word.html?v=202612152104" class="">文章題・規則性</a><a href="space.html?v=202612152104" class="">空間図形</a><a href="geometry.html?v=202612152104" class="">平面図形</a></nav>
+<main><div class="card"><h2 class="genre">関数<span class="date">12月16日の問題</span></h2>
+<div class="src">オリジナル（大分県公立入試形式）</div>
+<div class="statement">図のように、$AB=12\mathrm{cm}$、$BC=8\mathrm{cm}$ の長方形 $ABCD$ がある。点 $P$ は辺 $AB$ 上を頂点 $A$ から頂点 $B$ まで毎秒$1\mathrm{cm}$の速さで、点 $Q$ は辺 $BC$ 上を頂点 $B$ から頂点 $C$ まで毎秒$2\mathrm{cm}$の速さで、同時にそれぞれの頂点を出発する。点 $Q$ が頂点 $C$ に着くまでの間について、$P$、$Q$ が出発してから $x$ 秒後の $\triangle PBQ$ の面積を $y\mathrm{\mathrm{cm}}^2$ とする。次の問いに答えなさい。</div>
+<figure><svg viewBox="0 0 360 290" xmlns="http://www.w3.org/2000/svg" role="img">
+<line x1="50" y1="70" x2="290" y2="70" class="figline"/>
+<line x1="290" y1="70" x2="290" y2="230" class="figline"/>
+<line x1="290" y1="230" x2="50" y2="230" class="figline"/>
+<line x1="50" y1="230" x2="50" y2="70" class="figline"/>
+<line x1="110" y1="70" x2="290" y2="190" class="figline"/>
+<text x="34" y="76" class="figlabel" text-anchor="middle">A</text>
+<text x="306" y="76" class="figlabel" text-anchor="middle">B</text>
+<text x="306" y="236" class="figlabel" text-anchor="middle">C</text>
+<text x="34" y="236" class="figlabel" text-anchor="middle">D</text>
+<text x="110" y="56" class="figlabel" text-anchor="middle">P</text>
+<text x="308" y="196" class="figlabel" text-anchor="middle">Q</text>
+<text x="200" y="52" class="figlabel italic" text-anchor="middle">12cm</text>
+<text x="322" y="150" class="figlabel italic" text-anchor="middle">8cm</text>
+</svg></figure>
+<div class="subq"><span class="label">(1)</span> $y$ を $x$ の式で表しなさい。また、$x$ の変域を求めなさい。
+<details><summary>(1) ヒント</summary><div>$x$ 秒後の $PB$、$BQ$ の長さを $x$ で表そう。$Q$ が $C$ に着く時刻にも注意する。</div></details>
+<details><summary>(1) 解答</summary><div class="step">$x$ 秒後、$AP=xcm$ であるから $PB=(12-x)\mathrm{cm}$、$BQ=2xcm$ である。</div><div class="step">$y=\frac{1}{2}\times (12-x)\times 2x=-x^2+12x$ である。</div><div class="step">点 $Q$ は $8\div 2=4$ 秒後に頂点 $C$ に着くので、$x$ の変域は $0\le x\le 4$ である。</div><div class="final">答え：$y=-x^2+12x$、$0\le x\le 4$</div></details>
+</div>
+<div class="subq"><span class="label">(2)</span> $y$ の最大値と、そのときの $x$ の値を求めなさい。
+<details><summary>(2) ヒント</summary><div>$y=-(x-6)^2+36$ と変形し、頂点の $x$ 座標が変域に入るか確かめよう。</div></details>
+<details><summary>(2) 解答</summary><div class="step">$y=-x^2+12x=-(x-6)^2+36$ である。</div><div class="step">頂点の $x$ 座標 $6$ は変域 $0\le x\le 4$ の外にある。</div><div class="step">この変域では $x$ が大きくなるほど $y$ は大きくなるので、$x=4$ のとき最大になる。</div><div class="step">最大値は $-16+48=32$ である。</div><div class="final">答え：$x=4$ のとき最大値 $32$</div></details>
+</div>
+<div class="subq"><span class="label">(3)</span> $\triangle PBQ$ の面積が $27\mathrm{\mathrm{cm}}^2$ になるのは、出発してから何秒後か求めなさい。
+<details><summary>(3) ヒント</summary><div>$y=27$ として方程式を解き、変域に入る解だけを選ぼう。</div></details>
+<details><summary>(3) 解答</summary><div class="step">$-x^2+12x=27$ より $x^2-12x+27=0$、$(x-3)(x-9)=0$ である。</div><div class="step">$x=3$ または $x=9$ であるが、変域は $0\le x\le 4$ である。</div><div class="step">よって、出発してから $3$ 秒後である。</div><div class="final">答え：$3$秒後</div></details>
+</div>
+</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月15日</summary><div class="card"><h2 class="genre">関数<span class="date">12月15日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">図のように、放物線 $y=\frac{1}{4}x^2$ 上に$2$点 $A(6,9)$、$B(-2,1)$ がある。原点を $O$ とする。次の問いに答えなさい。</div>
 <figure><svg viewBox="0 0 400 330" xmlns="http://www.w3.org/2000/svg" role="img">
@@ -85,7 +115,8 @@ table.data th{background:#eef2fb}
 <details><summary>(3) ヒント</summary><div>$P(p,0)$ とおき、$PA^2+PB^2=AB^2$ の式を立てよう。</div></details>
 <details><summary>(3) 解答</summary><div class="step">$P(p,0)$ とおくと、$PA^2=(p-6)^2+9^2$、$PB^2=(p+2)^2+1^2$ である。</div><div class="step">$\angle APB=90^\circ$ であるから、$PA^2+PB^2=AB^2=128$ である。</div><div class="step">$(p-6)^2+81+(p+2)^2+1=128$ を整理すると $2p^2-8p-6=0$、すなわち $p^2-4p-3=0$ である。</div><div class="step">解の公式より $p=2\pm \sqrt{7}$ である。</div><div class="step">よって点 $P$ の座標は $(2+\sqrt{7},0)$、$(2-\sqrt{7},0)$ である。</div><div class="final">答え：$P(2+\sqrt{7},0)$、$P(2-\sqrt{7},0)$</div></details>
 </div>
-</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月14日</summary><div class="card"><h2 class="genre">関数<span class="date">12月14日の問題</span></h2>
+</div></details>
+<details class="past-date"><summary>12月14日</summary><div class="card"><h2 class="genre">関数<span class="date">12月14日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">図のように、放物線 $y=x^2$ 上に$2$点 $A(-3,9)$、$B(2,4)$ がある。原点を $O$ とする。次の問いに答えなさい。</div>
 <figure><svg viewBox="0 0 360 320" xmlns="http://www.w3.org/2000/svg" role="img">

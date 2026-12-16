@@ -57,8 +57,42 @@ table.data th,table.data td{border:1.5px solid #333;padding:4px 16px;text-align:
 table.data th{background:#eef2fb}
 </style></head>
 <body><header><h1>高校入試 1日1題</h1><div class="sub">数学｜小問集合・関数・確率・文章題・規則性・空間図形・平面図形</div></header>
-<nav><a href="index.html?v=202612142104" class="">ホーム</a><a href="basics.html?v=202612142104" class="">小問集合</a><a href="function.html?v=202612142104" class="">関数</a><a href="probability.html?v=202612142104" class="">確率</a><a href="word.html?v=202612142104" class="current">文章題・規則性</a><a href="space.html?v=202612142104" class="">空間図形</a><a href="geometry.html?v=202612142104" class="">平面図形</a></nav>
-<main><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月15日の問題</span></h2>
+<nav><a href="index.html?v=202612152104" class="">ホーム</a><a href="basics.html?v=202612152104" class="">小問集合</a><a href="function.html?v=202612152104" class="">関数</a><a href="probability.html?v=202612152104" class="">確率</a><a href="word.html?v=202612152104" class="current">文章題・規則性</a><a href="space.html?v=202612152104" class="">空間図形</a><a href="geometry.html?v=202612152104" class="">平面図形</a></nav>
+<main><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月16日の問題</span></h2>
+<div class="src">オリジナル（大分県公立入試形式）</div>
+<div class="statement">図のように、●と○を段ごとに交互に並べる。$1$段目には●を$1$個、$2$段目には○を$3$個、$3$段目には●を$5$個、$4$段目には○を$7$個というように、段が下がるごとに$2$個ずつ増やして並べる。次の問いに答えなさい。</div>
+<figure><svg viewBox="0 0 340 235" xmlns="http://www.w3.org/2000/svg" role="img">
+<polyline points="170,45 170,45" class="figline" fill="none"/>
+<text x="170.0" y="45" class="figlabel italic" text-anchor="middle">●</text>
+<text x="130.0" y="97" class="figlabel italic" text-anchor="middle">○</text>
+<text x="170.0" y="97" class="figlabel italic" text-anchor="middle">○</text>
+<text x="210.0" y="97" class="figlabel italic" text-anchor="middle">○</text>
+<text x="90.0" y="149" class="figlabel italic" text-anchor="middle">●</text>
+<text x="130.0" y="149" class="figlabel italic" text-anchor="middle">●</text>
+<text x="170.0" y="149" class="figlabel italic" text-anchor="middle">●</text>
+<text x="210.0" y="149" class="figlabel italic" text-anchor="middle">●</text>
+<text x="250.0" y="149" class="figlabel italic" text-anchor="middle">●</text>
+<text x="50.0" y="201" class="figlabel italic" text-anchor="middle">○</text>
+<text x="90.0" y="201" class="figlabel italic" text-anchor="middle">○</text>
+<text x="130.0" y="201" class="figlabel italic" text-anchor="middle">○</text>
+<text x="170.0" y="201" class="figlabel italic" text-anchor="middle">○</text>
+<text x="210.0" y="201" class="figlabel italic" text-anchor="middle">○</text>
+<text x="250.0" y="201" class="figlabel italic" text-anchor="middle">○</text>
+<text x="290.0" y="201" class="figlabel italic" text-anchor="middle">○</text>
+</svg></figure>
+<div class="subq"><span class="label">(1)</span> $6$段目まで並べたとき、●は全部で何個あるか求めなさい。
+<details><summary>(1) ヒント</summary><div>●があるのは奇数段目だけである。</div></details>
+<details><summary>(1) 解答</summary><div class="step">●があるのは$1$段目、$3$段目、$5$段目で、個数はそれぞれ$1$個、$5$個、$9$個である。</div><div class="step">全部で $1+5+9=15$ 個である。</div><div class="final">答え：$15$個</div></details>
+</div>
+<div class="subq"><span class="label">(2)</span> $n$ が奇数のとき、$n$ 段目まで並べたときの●の個数を、$n$ を用いて表しなさい。
+<details><summary>(2) ヒント</summary><div>●の個数は $1$、$5$、$9$、…、$2n-1$ と並ぶ。最初と最後の平均に注目しよう。</div></details>
+<details><summary>(2) 解答</summary><div class="step">●がある段は$1$段目から $n$ 段目までの奇数段目で、その段数は $(n+1)/2$ 段である。</div><div class="step">各段の●の個数は $1$、$5$、$9$、…、$2n-1$ で、最初と最後の平均は $(1+2n-1)/2=n$ である。</div><div class="step">よって●の個数は $n\times (n+1)/2=n(n+1)/2$ 個である。</div><div class="final">答え：$n(n+1)/2$ 個</div></details>
+</div>
+<div class="subq"><span class="label">(3)</span> ●が全部で$120$個になるのは、何段目まで並べたときか求めなさい。
+<details><summary>(3) ヒント</summary><div>$(2)$ の式を使って方程式を立てよう。</div></details>
+<details><summary>(3) 解答</summary><div class="step">$n(n+1)/2=120$ より $n^2+n-240=0$、$(n+16)(n-15)=0$ である。</div><div class="step">$n$ は正の奇数であるから $n=15$ である。</div><div class="step">よって、$15$段目まで並べたときである。</div><div class="final">答え：$15$段目</div></details>
+</div>
+</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月15日</summary><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月15日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">自然数を$1$から順に、横に$5$個ずつ並べる。$1$行目は左から右へ、$2$行目は右から左へというように、行ごとに並べる向きを変えていく。図は$4$行目まで並べたものである。次の問いに答えなさい。</div>
 <table class="data"><tr><th></th><th>$1$列目</th><th>$2$列目</th><th>$3$列目</th><th>$4$列目</th><th>$5$列目</th></tr><tr><th>$1$行目</th><td>$1$</td><td>$2$</td><td>$3$</td><td>$4$</td><td>$5$</td></tr><tr><th>$2$行目</th><td>$10$</td><td>$9$</td><td>$8$</td><td>$7$</td><td>$6$</td></tr><tr><th>$3$行目</th><td>$11$</td><td>$12$</td><td>$13$</td><td>$14$</td><td>$15$</td></tr><tr><th>$4$行目</th><td>$20$</td><td>$19$</td><td>$18$</td><td>$17$</td><td>$16$</td></tr></table>
@@ -74,7 +108,8 @@ table.data th{background:#eef2fb}
 <details><summary>(3) ヒント</summary><div>$78$ が何行目にあるかを、$5$ で割って考えよう。</div></details>
 <details><summary>(3) 解答</summary><div class="step">$78=5\times 15+3$ であるから、$78$ は $16$ 行目にある。</div><div class="step">$16$ 行目に並ぶ数は $76$ から $80$ で、偶数行目であるから左から順に $80$、$79$、$78$、$77$、$76$ となる。</div><div class="step">よって $78$ は $16$ 行目の左から$3$番目にある。</div><div class="final">答え：$16$行目の左から$3$番目</div></details>
 </div>
-</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月14日</summary><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月14日の問題</span></h2>
+</div></details>
+<details class="past-date"><summary>12月14日</summary><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月14日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">円の内部に直線を引いて、円をいくつかの部分に分ける。直線は、円と$2$点で交わるように引き、どの$2$本の直線も円の内部で交わり、$3$本以上の直線が$1$点で交わることはないものとする。図は直線を$4$本引いた場合である。次の問いに答えなさい。</div>
 <figure><svg viewBox="0 0 330 300" xmlns="http://www.w3.org/2000/svg" role="img">
