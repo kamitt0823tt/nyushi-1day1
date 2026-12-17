@@ -57,8 +57,40 @@ table.data th,table.data td{border:1.5px solid #333;padding:4px 16px;text-align:
 table.data th{background:#eef2fb}
 </style></head>
 <body><header><h1>高校入試 1日1題</h1><div class="sub">数学｜小問集合・関数・確率・文章題・規則性・空間図形・平面図形</div></header>
-<nav><a href="index.html?v=202612152104" class="">ホーム</a><a href="basics.html?v=202612152104" class="">小問集合</a><a href="function.html?v=202612152104" class="">関数</a><a href="probability.html?v=202612152104" class="">確率</a><a href="word.html?v=202612152104" class="">文章題・規則性</a><a href="space.html?v=202612152104" class="">空間図形</a><a href="geometry.html?v=202612152104" class="current">平面図形</a></nav>
-<main><div class="card"><h2 class="genre">平面図形<span class="date">12月16日の問題</span></h2>
+<nav><a href="index.html?v=202612162104" class="">ホーム</a><a href="basics.html?v=202612162104" class="">小問集合</a><a href="function.html?v=202612162104" class="">関数</a><a href="probability.html?v=202612162104" class="">確率</a><a href="word.html?v=202612162104" class="">文章題・規則性</a><a href="space.html?v=202612162104" class="">空間図形</a><a href="geometry.html?v=202612162104" class="current">平面図形</a></nav>
+<main><div class="card"><h2 class="genre">平面図形<span class="date">12月17日の問題</span></h2>
+<div class="src">オリジナル（大分県公立入試形式）</div>
+<div class="statement">図のように、$AB=9\mathrm{cm}$、$BC=12\mathrm{cm}$ の長方形 $ABCD$ がある。辺 $CD$ 上の点 $E$ について、線分 $AE$ を折り目として $\triangle ADE$ を折り返すと、頂点 $D$ が辺 $BC$ 上の点 $F$ に重なった。次の問いに答えなさい。</div>
+<figure><svg viewBox="0 0 330 305" xmlns="http://www.w3.org/2000/svg" role="img">
+<line x1="70" y1="270" x2="250" y2="270" class="figline"/>
+<line x1="250" y1="270" x2="250" y2="30" class="figline"/>
+<line x1="250" y1="30" x2="70" y2="30" class="figline"/>
+<line x1="70" y1="30" x2="70" y2="270" class="figline"/>
+<line x1="70" y1="270" x2="178.33989511483276" y2="30" class="figline"/>
+<line x1="178.33989511483276" y1="30" x2="250" y2="111.25492133612457" class="figline"/>
+<line x1="70" y1="270" x2="250" y2="111.25492133612457" class="figline"/>
+<text x="54" y="278" class="figlabel" text-anchor="middle">A</text>
+<text x="266" y="278" class="figlabel" text-anchor="middle">B</text>
+<text x="266" y="36" class="figlabel" text-anchor="middle">C</text>
+<text x="54" y="36" class="figlabel" text-anchor="middle">D</text>
+<text x="178.33989511483276" y="16" class="figlabel" text-anchor="middle">E</text>
+<text x="268" y="117.25492133612457" class="figlabel" text-anchor="middle">F</text>
+<text x="160" y="294" class="figlabel italic" text-anchor="middle">9cm</text>
+<text x="34" y="155" class="figlabel italic" text-anchor="middle">12cm</text>
+</svg></figure>
+<div class="subq"><span class="label">(1)</span> $\triangle ABF\sim \triangle FCE$ であることを証明しなさい。
+<details><summary>(1) ヒント</summary><div>折り返しにより $\angle AFE=90^\circ$ になることと、点 $F$ が辺 $BC$ 上にあることに注目しよう。</div></details>
+<details><summary>(1) 解答</summary><div class="step">折り返しにより $\angle AFE=\angle ADE=90^\circ$ である。</div><div class="step">点 $F$ は辺 $BC$ 上にあるから、$\angle AFB+\angle AFE+\angle EFC=180^\circ$ であり、$\angle AFB+\angle EFC=90^\circ$ である。</div><div class="step">$\triangle ABF$ において $\angle BAF+\angle AFB=90^\circ$ であるから、$\angle BAF=\angle EFC$ である。</div><div class="step">$\triangle ABF$ と $\triangle FCE$ において、$\angle B=\angle C=90^\circ$、$\angle BAF=\angle EFC$ である。</div><div class="step">$2$組の角がそれぞれ等しいので、$\triangle ABF\sim \triangle FCE$ である。</div><div class="final">答え：$\triangle ABF\sim \triangle FCE(2$組の角がそれぞれ等しい$)$</div></details>
+</div>
+<div class="subq"><span class="label">(2)</span> 線分 $BF$ の長さと、線分 $DE$ の長さをそれぞれ求めなさい。
+<details><summary>(2) ヒント</summary><div>折り返しにより $AF=AD$、$EF=DE$ である。$(1)$ の相似比も使おう。</div></details>
+<details><summary>(2) 解答</summary><div class="step">折り返しにより $AF=AD=12\mathrm{cm}$ であるから、$\triangle ABF$ で三平方の定理より、$BF=\sqrt{12^2-9^2}=3\sqrt{7}\mathrm{cm}$ である。</div><div class="step">$FC=BC-BF=12-3\sqrt{7}\mathrm{cm}$ である。$DE=EF=xcm$ とすると、$CE=(9-x)\mathrm{cm}$ である。</div><div class="step">$\triangle ABF\sim \triangle FCE$ より $AB:FC=BF:CE$、すなわち $9:(12-3\sqrt{7})=3\sqrt{7}:(9-x)$ である。</div><div class="step">$9(9-x)=3\sqrt{7}(12-3\sqrt{7})=36\sqrt{7}-63$ より $9x=144-36\sqrt{7}$、$x=16-4\sqrt{7}$ である。</div><div class="step">よって、$BF=3\sqrt{7}\mathrm{cm}$、$DE=(16-4\sqrt{7})\mathrm{cm}$ である。</div><div class="final">答え：$BF=3\sqrt{7}\mathrm{cm}$、$DE=(16-4\sqrt{7})\mathrm{cm}$</div></details>
+</div>
+<div class="subq"><span class="label">(3)</span> 四角形 $ABFE$ の面積を求めなさい。
+<details><summary>(3) ヒント</summary><div>長方形 $ABCD$ の面積から、$\triangle ADE$ と $\triangle FCE$ の面積を引こう。</div></details>
+<details><summary>(3) 解答</summary><div class="step">長方形 $ABCD$ の面積は $9\times 12=108\mathrm{\mathrm{cm}}^2$ である。</div><div class="step">$\triangle ADE$ の面積は $\frac{1}{2}\times 12\times (16-4\sqrt{7})=(96-24\sqrt{7})\mathrm{\mathrm{cm}}^2$ である。</div><div class="step">$CE=9-(16-4\sqrt{7})=(4\sqrt{7}-7)\mathrm{cm}$ であるから、$\triangle FCE$ の面積は $\frac{1}{2}\times (12-3\sqrt{7})\times (4\sqrt{7}-7)=(69\sqrt{7}-168)/2\mathrm{\mathrm{cm}}^2$ である。</div><div class="step">よって四角形 $ABFE$ の面積は $108-(96-24\sqrt{7})-(69\sqrt{7}-168)/2=(96-(21\sqrt{7})/2)\mathrm{\mathrm{cm}}^2$ である。</div><div class="final">答え：$(96-(21\sqrt{7})/2)\mathrm{\mathrm{cm}}^2$</div></details>
+</div>
+</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月16日</summary><div class="card"><h2 class="genre">平面図形<span class="date">12月16日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">図のように、点 $O$ を中心とする円の外部に点 $P$ があり、点 $P$ からこの円に引いた$2$本の接線の接点をそれぞれ $A$、$B$ とする。線分 $OP$ と線分 $AB$ との交点を $H$ とする。円の半径は$6\mathrm{cm}$、$OP=10\mathrm{cm}$ である。次の問いに答えなさい。</div>
 <figure><svg viewBox="0 0 400 350" xmlns="http://www.w3.org/2000/svg" role="img">
@@ -88,7 +120,8 @@ table.data th{background:#eef2fb}
 <details><summary>(3) ヒント</summary><div>$H$ は $AB$ の中点である。$PH$ の長さも求めよう。</div></details>
 <details><summary>(3) 解答</summary><div class="step">直線 $OP$ は線分 $AB$ の垂直二等分線であるから、$AB=2AH=\frac{48}{5}\mathrm{cm}$ である。</div><div class="step">$\triangle OAH$ で三平方の定理より、$OH=√(6^2-\frac{24}{5}^2)=\frac{18}{5}\mathrm{cm}$ である。</div><div class="step">$PH=OP-OH=10-\frac{18}{5}=\frac{32}{5}\mathrm{cm}$ である。</div><div class="step">$\triangle PAB$ の面積は $\frac{1}{2}\times \frac{48}{5}\times \frac{32}{5}=\frac{768}{25}\mathrm{\mathrm{cm}}^2$ である。</div><div class="final">答え：$AB=\frac{48}{5}\mathrm{cm}$、$\triangle PAB$ の面積は $\frac{768}{25}\mathrm{\mathrm{cm}}^2$</div></details>
 </div>
-</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月15日</summary><div class="card"><h2 class="genre">平面図形<span class="date">12月15日の問題</span></h2>
+</div></details>
+<details class="past-date"><summary>12月15日</summary><div class="card"><h2 class="genre">平面図形<span class="date">12月15日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">図のように、$AB=8\mathrm{cm}$、$BC=6\mathrm{cm}$ の長方形 $ABCD$ がある。辺 $CD$ 上に $DE=2\mathrm{cm}$ となる点 $E$ をとり、線分 $AE$ と対角線 $BD$ との交点を $F$ とする。次の問いに答えなさい。</div>
 <figure><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" role="img">
