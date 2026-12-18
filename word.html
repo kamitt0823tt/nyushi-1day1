@@ -57,8 +57,28 @@ table.data th,table.data td{border:1.5px solid #333;padding:4px 16px;text-align:
 table.data th{background:#eef2fb}
 </style></head>
 <body><header><h1>高校入試 1日1題</h1><div class="sub">数学｜小問集合・関数・確率・文章題・規則性・空間図形・平面図形</div></header>
-<nav><a href="index.html?v=202612162104" class="">ホーム</a><a href="basics.html?v=202612162104" class="">小問集合</a><a href="function.html?v=202612162104" class="">関数</a><a href="probability.html?v=202612162104" class="">確率</a><a href="word.html?v=202612162104" class="current">文章題・規則性</a><a href="space.html?v=202612162104" class="">空間図形</a><a href="geometry.html?v=202612162104" class="">平面図形</a></nav>
-<main><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月17日の問題</span></h2>
+<nav><a href="index.html?v=202612172108" class="">ホーム</a><a href="basics.html?v=202612172108" class="">小問集合</a><a href="function.html?v=202612172108" class="">関数</a><a href="probability.html?v=202612172108" class="">確率</a><a href="word.html?v=202612172108" class="current">文章題・規則性</a><a href="space.html?v=202612172108" class="">空間図形</a><a href="geometry.html?v=202612172108" class="">平面図形</a></nav>
+<main><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月18日の問題</span></h2>
+<div class="src">オリジナル（大分県公立入試形式）</div>
+<div class="statement">図のように、同じ長さの棒を使って正六角形を作り、$1$辺を共有するように横に並べていく。図は正六角形が$3$個の場合である。次の問いに答えなさい。</div>
+<figure><svg viewBox="0 0 365 215" xmlns="http://www.w3.org/2000/svg" role="img">
+<polyline points="85.0,50.0 37.4,77.5 37.4,132.5 85.0,160.0 132.6,132.5 132.6,77.5 85.0,50.0" class="figline" fill="none"/>
+<polyline points="180.3,50.0 132.6,77.5 132.6,132.5 180.3,160.0 227.9,132.5 227.9,77.5 180.3,50.0" class="figline" fill="none"/>
+<polyline points="275.5,50.0 227.9,77.5 227.9,132.5 275.5,160.0 323.2,132.5 323.2,77.5 275.5,50.0" class="figline" fill="none"/>
+</svg></figure>
+<div class="subq"><span class="label">(1)</span> 正六角形が$3$個のとき、棒は何本必要か求めなさい。
+<details><summary>(1) ヒント</summary><div>となり合う正六角形は、$1$辺を共有している。</div></details>
+<details><summary>(1) 解答</summary><div class="step">正六角形$1$個では棒は$6$本必要である。</div><div class="step">正六角形を$1$個増やすごとに、共有する$1$辺の分を除いて棒が$4$本増える。</div><div class="step">$3$個のときは $6+4\times 2=14$ 本必要である。</div><div class="final">答え：$14$本</div></details>
+</div>
+<div class="subq"><span class="label">(2)</span> 正六角形が $n$ 個のとき、必要な棒の本数を $n$ を用いて表しなさい。
+<details><summary>(2) ヒント</summary><div>$(1)$ の考え方で、$n$ 個のときの本数を式にしよう。</div></details>
+<details><summary>(2) 解答</summary><div class="step">正六角形$1$個で$6$本、$1$個増えるごとに$4$本増える。</div><div class="step">$n$ 個のときは $6+4(n-1)=4n+2$ で、$(4n+2)$本である。</div><div class="final">答え：$(4n+2)$本</div></details>
+</div>
+<div class="subq"><span class="label">(3)</span> 棒が$100$本あるとき、正六角形は最大で何個作れるか求めなさい。また、そのとき棒は何本余るか求めなさい。
+<details><summary>(3) ヒント</summary><div>$4n+2$ が $100$ 以下になる最大の整数 $n$ を求めよう。</div></details>
+<details><summary>(3) 解答</summary><div class="step">$4n+2\le 100$ より $4n\le 98$、$n\le 24.5$ である。</div><div class="step">$n$ は整数であるから、最大で$24$個作れる。</div><div class="step">このとき使う棒は $4\times 24+2=98$ 本で、$100-98=2$ 本余る。</div><div class="final">答え：最大$24$個、棒は$2$本余る</div></details>
+</div>
+</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月17日</summary><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月17日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">図のように、縦$12m$、横$20m$の長方形の土地に、縦と横にまっすぐ通る同じ幅の道を十字形につくり、残りを花壇にする。道の幅を $xm$ とする。次の問いに答えなさい。</div>
 <figure><svg viewBox="0 0 385 275" xmlns="http://www.w3.org/2000/svg" role="img">
@@ -87,7 +107,8 @@ table.data th{background:#eef2fb}
 <details><summary>(3) ヒント</summary><div>$(2)$ の式を使って方程式を立て、道の幅として適する解を選ぼう。</div></details>
 <details><summary>(3) 解答</summary><div class="step">$x^2-32x+240=153$ より $x^2-32x+87=0$、$(x-3)(x-29)=0$ である。</div><div class="step">$x=3$ または $x=29$ であるが、道の幅は土地の縦$12m$より小さいので、$x=29$ は適さない。</div><div class="step">よって、道の幅は $3m$ である。</div><div class="final">答え：$3m$</div></details>
 </div>
-</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月16日</summary><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月16日の問題</span></h2>
+</div></details>
+<details class="past-date"><summary>12月16日</summary><div class="card"><h2 class="genre">文章題・規則性<span class="date">12月16日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">図のように、●と○を段ごとに交互に並べる。$1$段目には●を$1$個、$2$段目には○を$3$個、$3$段目には●を$5$個、$4$段目には○を$7$個というように、段が下がるごとに$2$個ずつ増やして並べる。次の問いに答えなさい。</div>
 <figure><svg viewBox="0 0 340 235" xmlns="http://www.w3.org/2000/svg" role="img">
