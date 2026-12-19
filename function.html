@@ -29,6 +29,8 @@ figure svg{max-width:min(88%,420px);height:auto}
 .figline.dashed{stroke-width:1.4;stroke-dasharray:6 4}
 .axis{stroke:#111;stroke-width:1.4}
 .rightangle{stroke:#111;stroke-width:1.3}
+.anglemark{stroke:#111;stroke-width:1.6}
+.dot{fill:#111}
 .figlabel{font-size:19px;font-family:"Times New Roman","Hiragino Mincho ProN",serif;fill:#111}
 .figlabel.italic{font-style:italic}
 .figlabel.invert{fill:#fff}
@@ -57,8 +59,36 @@ table.data th,table.data td{border:1.5px solid #333;padding:4px 16px;text-align:
 table.data th{background:#eef2fb}
 </style></head>
 <body><header><h1>高校入試 1日1題</h1><div class="sub">数学｜小問集合・関数・確率・文章題・規則性・空間図形・平面図形</div></header>
-<nav><a href="index.html?v=202612172108" class="">ホーム</a><a href="basics.html?v=202612172108" class="">小問集合</a><a href="function.html?v=202612172108" class="current">関数</a><a href="probability.html?v=202612172108" class="">確率</a><a href="word.html?v=202612172108" class="">文章題・規則性</a><a href="space.html?v=202612172108" class="">空間図形</a><a href="geometry.html?v=202612172108" class="">平面図形</a></nav>
-<main><div class="card"><h2 class="genre">関数<span class="date">12月18日の問題</span></h2>
+<nav><a href="index.html?v=202612182111" class="">ホーム</a><a href="basics.html?v=202612182111" class="">小問集合</a><a href="function.html?v=202612182111" class="current">関数</a><a href="probability.html?v=202612182111" class="">確率</a><a href="word.html?v=202612182111" class="">文章題・規則性</a><a href="space.html?v=202612182111" class="">空間図形</a><a href="geometry.html?v=202612182111" class="">平面図形</a></nav>
+<main><div class="card"><h2 class="genre">関数<span class="date">12月19日の問題</span></h2>
+<div class="src">オリジナル（大分県公立入試形式）</div>
+<div class="statement">図のように、放物線 $y=\frac{1}{2}x^2$ 上に$2$点 $A$、$B$ があり、点 $A$ の $x$ 座標は $-2$、点 $B$ の $x$ 座標は $6$ である。直線 $AB$ と $x$ 軸との交点を $C$ とし、原点を $O$ とする。次の問いに答えなさい。</div>
+<figure><svg viewBox="0 0 380 300" xmlns="http://www.w3.org/2000/svg" role="img">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#111"/></marker></defs>
+<line x1="4.0" y1="270" x2="374.0" y2="270" class="axis" marker-end="url(#arrow)"/>
+<line x1="170" y1="296.0" x2="170" y2="6.0" class="axis" marker-end="url(#arrow)"/>
+<text x="364.0" y="290" class="figlabel italic">x</text>
+<text x="180" y="18.0" class="figlabel italic">y</text>
+<polyline points="92.0,16.5 95.0,35.6 98.0,54.0 101.0,71.6 104.0,88.5 107.0,104.6 110.0,120.0 113.0,134.6 116.0,148.5 119.0,161.6 122.0,174.0 125.0,185.6 128.0,196.5 131.0,206.6 134.0,216.0 137.0,224.6 140.0,232.5 143.0,239.6 146.0,246.0 149.0,251.6 152.0,256.5 155.0,260.6 158.0,264.0 161.0,266.6 164.0,268.5 167.0,269.6 170.0,270.0 173.0,269.6 176.0,268.5 179.0,266.6 182.0,264.0 185.0,260.6 188.0,256.5 191.0,251.6 194.0,246.0 197.0,239.6 200.0,232.5 203.0,224.6 206.0,216.0 209.0,206.6 212.0,196.5 215.0,185.6 218.0,174.0 221.0,161.6 224.0,148.5 227.0,134.6 230.0,120.0 233.0,104.6 236.0,88.5 239.0,71.6 242.0,54.0 245.0,35.6 248.0,16.5" class="figline" fill="none"/>
+<line x1="134" y1="270" x2="242" y2="54" class="figline"/>
+<text x="124" y="250" class="figlabel" text-anchor="middle">A</text>
+<text x="258" y="58" class="figlabel" text-anchor="middle">B</text>
+<text x="134" y="292" class="figlabel" text-anchor="middle">C</text>
+<text x="156" y="290" class="figlabel" text-anchor="middle">O</text>
+</svg></figure>
+<div class="subq"><span class="label">(1)</span> 点 $A$、$B$ の座標と、直線 $AB$ の式を求めなさい。
+<details><summary>(1) ヒント</summary><div>$x$ 座標を放物線の式に代入して $y$ 座標を求める。</div></details>
+<details><summary>(1) 解答</summary><div class="step">$x=-2$ のとき $y=\frac{1}{2}\times 4=2$、$x=6$ のとき $y=\frac{1}{2}\times 36=18$ であるから、$A(-2,2)$、$B(6,18)$である。</div><div class="step">直線 $AB$ の傾きは $(18-2)/(6-(-2))=2$ で、$A$ を通るから、式は $y=2x+6$ である。</div><div class="final">答え：$A(-2,2)$、$B(6,18)$、直線 $AB:y=2x+6$</div></details>
+</div>
+<div class="subq"><span class="label">(2)</span> 点 $C$ の座標と、$\triangle OAB$ の面積を求めなさい。
+<details><summary>(2) ヒント</summary><div>$\triangle OAB$ は、直線 $AB$ と $x$ 軸との交点 $C$ を使って$2$つの三角形に分けるとよい。</div></details>
+<details><summary>(2) 解答</summary><div class="step">$y=0$ とすると $x=-3$ であるから、$C(-3,0)$である。</div><div class="step">$\triangle OAB=\triangle OCB-\triangle OCA=\frac{1}{2}\times 3\times 18-\frac{1}{2}\times 3\times 2=27-3=24$ である。</div><div class="final">答え：$C(-3,0)$、$\triangle OAB$ の面積は $24$</div></details>
+</div>
+<div class="subq"><span class="label">(3)</span> 点 $P$ は放物線 $y=\frac{1}{2}x^2$ 上の点で、その $x$ 座標は正である。直線 $OP$ が直線 $AB$ と平行になるとき、点 $P$ の座標と $\triangle PAB$ の面積を求めなさい。
+<details><summary>(3) ヒント</summary><div>$P$ の $x$ 座標を $t$ と置き、直線 $OP$ の傾きが$2$になることから $t$ を求める。</div></details>
+<details><summary>(3) 解答</summary><div class="step">$P(t,\frac{1}{2}t^2)$とすると、直線 $OP$ の傾きは $\frac{1}{2}t^2/t=\frac{1}{2}t$ である。直線 $AB$ の傾き$2$と等しいから $\frac{1}{2}t=2$、$t=4$ で、$P(4,8)$である。</div><div class="step">直線 $OP$ は直線 $AB$ と平行であるから、$AB$ を底辺とすると点 $P$ と点 $O$ から直線 $AB$ までの距離は等しく、$\triangle PAB$ の面積は $\triangle OAB$ の面積と等しい。よって、$\triangle PAB$ の面積は$24$である。</div><div class="final">答え：$P(4,8)$、$\triangle PAB$ の面積は $24$</div></details>
+</div>
+</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月18日</summary><div class="card"><h2 class="genre">関数<span class="date">12月18日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">図のように、放物線 $y=-\frac{1}{2}x^2$ 上に$2$点 $A(-4,-8)$、$B(2,-2)$がある。直線 $AB$ と $x$ 軸との交点を $C$ とし、原点を $O$ とする。次の問いに答えなさい。</div>
 <figure><svg viewBox="0 0 380 300" xmlns="http://www.w3.org/2000/svg" role="img">
@@ -86,7 +116,8 @@ table.data th{background:#eef2fb}
 <details><summary>(3) ヒント</summary><div>点 $C$ を使って、$\triangle PAB$ の面積を線分 $PC$ の長さで表そう。</div></details>
 <details><summary>(3) 解答</summary><div class="step">$\triangle OAB$ の面積は $(2)$ より $12$ であるから、$\triangle PAB$ の面積は $24$ である。</div><div class="step">$\triangle PAB$ の面積は、点 $A$、$B$ が $x$ 軸の同じ側にあるので、$\triangle PCA$ の面積と $\triangle PCB$ の面積の差である。点 $A$、$B$ から $x$ 軸までの距離はそれぞれ $8$、$2$ であるから、$\triangle PAB$ の面積は $\frac{1}{2}\times PC\times 8-\frac{1}{2}\times PC\times 2=3PC$ である。</div><div class="step">$3PC=24$ より $PC=8$ である。点 $C$ の $x$ 座標は $4$ であるから、$t=4-8=-4$ または $t=4+8=12$ である。</div><div class="step">よって、$P(-4,0)$、$P(12,0)$である。</div><div class="final">答え：$P(-4,0)$、$P(12,0)$</div></details>
 </div>
-</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月17日</summary><div class="card"><h2 class="genre">関数<span class="date">12月17日の問題</span></h2>
+</div></details>
+<details class="past-date"><summary>12月17日</summary><div class="card"><h2 class="genre">関数<span class="date">12月17日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">図のように、放物線 $y=ax^2(a>0)$の上に$2$点 $A(-2,3)$、$B$ があり、点 $B$ の $x$ 座標は $4$ である。直線 $AB$ と $x$ 軸との交点を $C$ とし、原点を $O$ とする。次の問いに答えなさい。</div>
 <figure><svg viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" role="img">
