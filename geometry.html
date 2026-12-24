@@ -59,8 +59,73 @@ table.data th,table.data td{border:1.5px solid #333;padding:4px 16px;text-align:
 table.data th{background:#eef2fb}
 </style></head>
 <body><header><h1>高校入試 1日1題</h1><div class="sub">数学｜小問集合・関数・確率・文章題・規則性・空間図形・平面図形</div></header>
-<nav><a href="index.html?v=202612212106" class="">ホーム</a><a href="basics.html?v=202612212106" class="">小問集合</a><a href="function.html?v=202612212106" class="">関数</a><a href="probability.html?v=202612212106" class="">確率</a><a href="word.html?v=202612212106" class="">文章題・規則性</a><a href="space.html?v=202612212106" class="">空間図形</a><a href="geometry.html?v=202612212106" class="current">平面図形</a></nav>
-<main><div class="card"><h2 class="genre">平面図形<span class="date">12月22日の問題</span></h2>
+<nav><a href="index.html?v=202612232105" class="">ホーム</a><a href="basics.html?v=202612232105" class="">小問集合</a><a href="function.html?v=202612232105" class="">関数</a><a href="probability.html?v=202612232105" class="">確率</a><a href="word.html?v=202612232105" class="">文章題・規則性</a><a href="space.html?v=202612232105" class="">空間図形</a><a href="geometry.html?v=202612232105" class="current">平面図形</a></nav>
+<main><div class="card"><h2 class="genre">平面図形<span class="date">12月24日の問題</span></h2>
+<div class="src">オリジナル（大分県公立入試形式）</div>
+<div class="statement">図のように、$AB=AC=10\mathrm{cm}$、$\angle BAC=36^\circ$ の $\triangle ABC$ がある。$\angle B$ の二等分線が辺 $AC$ と交わる点を $D$ とする。次の問いに答えなさい。</div>
+<figure><svg viewBox="0 0 340 330" xmlns="http://www.w3.org/2000/svg" role="img">
+<line x1="179.2" y1="56.7" x2="105" y2="285" class="figline"/>
+<line x1="105" y1="285" x2="253.3" y2="285" class="figline"/>
+<line x1="253.3" y1="285" x2="225.0" y2="197.8" class="figline"/>
+<line x1="225.0" y1="197.8" x2="179.2" y2="56.7" class="figline"/>
+<line x1="105" y1="285" x2="225.0" y2="197.8" class="figline"/>
+<path d="M168.7,89.0 A34,34 0 0 0 189.7,89.0" class="anglemark" fill="none"/>
+<path d="M114.3,256.5 A30,30 0 0 1 129.3,267.4" class="anglemark" fill="none"/>
+<path d="M140.6,259.1 A44,44 0 0 1 149.0,285.0" class="anglemark" fill="none"/>
+<circle cx="105.0" cy="285.0" r="4.5" class="dot"/>
+<circle cx="225.0" cy="197.8" r="4.5" class="dot"/>
+<text x="179.2" y="40.7" class="figlabel" text-anchor="middle">A</text>
+<text x="88" y="299" class="figlabel" text-anchor="middle">B</text>
+<text x="270.3" y="299" class="figlabel" text-anchor="middle">C</text>
+<text x="244.0" y="193.8" class="figlabel" text-anchor="middle">D</text>
+<text x="179.2" y="114.7" class="figlabel italic" style="font-size:15px" text-anchor="middle">36°</text>
+</svg></figure>
+<div class="subq"><span class="label">(1)</span> $\triangle ABC\sim \triangle BCD$ であることを証明しなさい。
+<details><summary>(1) ヒント</summary><div>まず $\triangle ABC$ の底角の大きさを求め、$\angle DBC$ と $\angle BDC$ の大きさを求める。</div></details>
+<details><summary>(1) 解答</summary><div class="step">$AB=AC$ であるから、$\angle ABC=\angle ACB=(180^\circ-36^\circ)\div 2=72^\circ$ である。</div><div class="step">線分 $BD$ は $\angle B$ の二等分線であるから、$\angle DBC=72^\circ\div 2=36^\circ$ である。</div><div class="step">よって、$\angle BDC=180^\circ-36^\circ-72^\circ=72^\circ$ である。</div><div class="step">$\triangle ABC$ と $\triangle BCD$ において、$\angle BAC=\angle CBD=36^\circ$、$\angle ACB=\angle BDC=72^\circ$ であるから、$2$組の角がそれぞれ等しく、$\triangle ABC\sim \triangle BCD$ である。</div><div class="final">答え：$\triangle ABC\sim \triangle BCD(2$組の角がそれぞれ等しい$)$</div></details>
+</div>
+<div class="subq"><span class="label">(2)</span> $AD=BC$ であることを示しなさい。
+<details><summary>(2) ヒント</summary><div>$\triangle ABD$ と $\triangle BCD$ が、それぞれ二等辺三角形であることに注目する。</div></details>
+<details><summary>(2) 解答</summary><div class="step">$\angle ABD=36^\circ=\angle BAD$ であるから、$\triangle ABD$ は二等辺三角形であり、$AD=BD$ である。</div><div class="step">$\angle BDC=72^\circ=\angle BCD$ であるから、$\triangle BCD$ は二等辺三角形であり、$BD=BC$ である。</div><div class="step">よって、$AD=BC$ である。</div><div class="final">答え：$AD=BD=BC$ であるから、$AD=BC$</div></details>
+</div>
+<div class="subq"><span class="label">(3)</span> 辺 $BC$ の長さを求めなさい。
+<details><summary>(3) ヒント</summary><div>$BC=xcm$ とおき、$(2)$ の結果から $CD$ の長さを $x$ で表して、相似比の関係を使う。</div></details>
+<details><summary>(3) 解答</summary><div class="step">$BC=xcm$ とおくと、$(2)$ より $AD=xcm$ であるから、$CD=AC-AD=(10-x)\mathrm{cm}$ である。</div><div class="step">$\triangle ABC\sim \triangle BCD$ であるから、$AB:BC=BC:CD$ より、$10:x=x:(10-x)$ となる。</div><div class="step">よって、$x^2=10(10-x)$ となり、$x^2+10x-100=0$ を解くと、$x=-5\pm 5\sqrt{5}$ である。</div><div class="step">$x>0$ であるから、$BC=(-5+5\sqrt{5})\mathrm{cm}$ である。</div><div class="final">答え：$(-5+5\sqrt{5})\mathrm{cm}$</div></details>
+</div>
+</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月23日</summary><div class="card"><h2 class="genre">平面図形<span class="date">12月23日の問題</span></h2>
+<div class="src">オリジナル（大分県公立入試形式）</div>
+<div class="statement">図のように、$AB=14\mathrm{cm}$、$AC=10\mathrm{cm}$、$BC=12\mathrm{cm}$ の $\triangle ABC$ がある。辺 $AB$ 上に $AD=5\mathrm{cm}$ となる点 $D$ を、辺 $AC$ 上に $AE=7\mathrm{cm}$ となる点 $E$ をとる。線分 $BE$ と線分 $CD$ との交点を $F$ とする。次の問いに答えなさい。</div>
+<figure><svg viewBox="0 0 390 310" xmlns="http://www.w3.org/2000/svg" role="img">
+<line x1="270.0" y1="74.0" x2="70" y2="270" class="figline"/>
+<line x1="70" y1="270" x2="310" y2="270" class="figline"/>
+<line x1="310" y1="270" x2="270.0" y2="74.0" class="figline"/>
+<line x1="198.6" y1="144.0" x2="298.0" y2="211.2" class="figline"/>
+<line x1="70" y1="270" x2="298.0" y2="211.2" class="figline"/>
+<line x1="310" y1="270" x2="198.6" y2="144.0" class="figline"/>
+<circle cx="265.4" cy="219.6" r="4.5" class="dot"/>
+<circle cx="70.0" cy="270.0" r="4.5" class="dot"/>
+<circle cx="310.0" cy="270.0" r="4.5" class="dot"/>
+<text x="274.0" y="58.0" class="figlabel" text-anchor="middle">A</text>
+<text x="54" y="284" class="figlabel" text-anchor="middle">B</text>
+<text x="326" y="284" class="figlabel" text-anchor="middle">C</text>
+<text x="180.6" y="136.0" class="figlabel" text-anchor="middle">D</text>
+<text x="316.0" y="207.2" class="figlabel" text-anchor="middle">E</text>
+<text x="269.4" y="245.6" class="figlabel" text-anchor="middle">F</text>
+</svg></figure>
+<div class="subq"><span class="label">(1)</span> $\triangle ADE\sim \triangle ACB$ であることを証明しなさい。
+<details><summary>(1) ヒント</summary><div>$\angle A$ が共通であることと、その両側の辺の比に注目する。</div></details>
+<details><summary>(1) 解答</summary><div class="step">$\triangle ADE$ と $\triangle ACB$ において、$\angle DAE=\angle CAB($共通$)$である。</div><div class="step">$AD/AC=\frac{5}{10}=\frac{1}{2}$、$AE/AB=\frac{7}{14}=\frac{1}{2}$ であるから、$AD:AC=AE:AB$ である。</div><div class="step">$2$組の辺の比が等しく、その間の角が等しいから、$\triangle ADE\sim \triangle ACB$ である。</div><div class="final">答え：$\triangle ADE\sim \triangle ACB(2$組の辺の比とその間の角がそれぞれ等しい$)$</div></details>
+</div>
+<div class="subq"><span class="label">(2)</span> 線分 $DE$ の長さを求めなさい。
+<details><summary>(2) ヒント</summary><div>$DE$ に対応する辺は $CB$ であり、相似比は$1:2$である。</div></details>
+<details><summary>(2) 解答</summary><div class="step">$\triangle ADE$ と $\triangle ACB$ の相似比は$1:2$であるから、$DE=BC\times \frac{1}{2}=12\times \frac{1}{2}=6\mathrm{cm}$ である。</div><div class="final">答え：$6\mathrm{cm}$</div></details>
+</div>
+<div class="subq"><span class="label">(3)</span> 線分 $BF$ と線分 $FE$ の長さの比 $BF:FE$ を求めなさい。
+<details><summary>(3) ヒント</summary><div>$\triangle ABC$ の面積を $S$ として、$\triangle BDC$ と $\triangle EDC$ の面積を $S$ で表す。$BF:FE$ は、この$2$つの三角形の面積の比に等しい。</div></details>
+<details><summary>(3) 解答</summary><div class="step">$\triangle ABC$ の面積を $S$ とする。$BD=14-5=9\mathrm{cm}$ であるから、$\triangle BDC$ の面積は、底辺を $AB$、$DB$ とみたときの高さが共通であることより、$\frac{9}{14}S$ である。</div><div class="step">$\triangle ADE$ は $\triangle ACB$ と相似比$1:2$であるから、その面積は $\frac{1}{4}S$ である。よって、$\triangle EDC$ の面積は $S-\frac{1}{4}S-\frac{9}{14}S=\frac{3}{28}S$ である。</div><div class="step">$\triangle BDC$ と $\triangle EDC$ は底辺 $DC$ が共通であるから、その面積の比は、点 $B$、$E$ から直線 $DC$ までの距離の比に等しく、これは $BF:FE$ に等しい。</div><div class="step">よって、$BF:FE=\frac{9}{14}S:\frac{3}{28}S=6:1$ である。</div><div class="final">答え：$BF:FE=6:1$</div></details>
+</div>
+</div></details>
+<details class="past-date"><summary>12月22日</summary><div class="card"><h2 class="genre">平面図形<span class="date">12月22日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">図のように、$AB=12\mathrm{cm}$、$BC=18\mathrm{cm}$、$AC=15\mathrm{cm}$の $\triangle ABC$ がある。辺 $AC$ 上に $AD=6\mathrm{cm}$ となる点 $D$ をとり、線分 $BD$ は $\angle B$ の二等分線である。点 $D$ を通り辺 $BC$ に平行な直線と辺 $AB$ との交点を $E$ とする。次の問いに答えなさい。</div>
 <figure><svg viewBox="0 0 400 295" xmlns="http://www.w3.org/2000/svg" role="img">
@@ -93,7 +158,8 @@ table.data th{background:#eef2fb}
 <details><summary>(3) ヒント</summary><div>$\angle EBD$ と $\angle EDB$ が等しいことに注目する。面積は相似比から考える。</div></details>
 <details><summary>(3) 解答</summary><div class="step">$BD$ は $\angle B$ の二等分線であるから $\angle EBD=\angle DBC$ であり、$DE\parallel BC$ であるから錯角により $\angle EDB=\angle DBC$ である。よって $\angle EBD=\angle EDB$ で、$\triangle EBD$ は $EB=ED$ の二等辺三角形である。</div><div class="step">$ED=\frac{36}{5}\mathrm{cm}$ であるから、$EB=\frac{36}{5}\mathrm{cm}$ である。</div><div class="step">相似比が$2:5$であるから、$\triangle AED$ と $\triangle ABC$ の面積比は$4:25$である。よって、四角形 $EBCD$ の面積は $\triangle ABC$ の面積の $1-\frac{4}{25}=\frac{21}{25}$倍である。</div><div class="final">答え：$EB=\frac{36}{5}\mathrm{cm}$、四角形 $EBCD$ の面積は $\triangle ABC$ の面積の$\frac{21}{25}$倍</div></details>
 </div>
-</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月21日</summary><div class="card"><h2 class="genre">平面図形<span class="date">12月21日の問題</span></h2>
+</div></details>
+<details class="past-date"><summary>12月21日</summary><div class="card"><h2 class="genre">平面図形<span class="date">12月21日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">図のように、$AB=6\mathrm{cm}$、$AC=8\mathrm{cm}$、$BC=7\mathrm{cm}$の $\triangle ABC$ がある。$\angle A$ の二等分線が辺 $BC$ と交わる点を $D$、$\triangle ABC$ の外接円と再び交わる点を $E$ とする。$BD=3\mathrm{cm}$、$DC=4\mathrm{cm}$、$AD=6\mathrm{cm}$、$AE=8\mathrm{cm}$である。次の問いに答えなさい。</div>
 <figure><svg viewBox="0 0 360 310" xmlns="http://www.w3.org/2000/svg" role="img">

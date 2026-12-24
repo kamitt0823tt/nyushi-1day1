@@ -59,8 +59,39 @@ table.data th,table.data td{border:1.5px solid #333;padding:4px 16px;text-align:
 table.data th{background:#eef2fb}
 </style></head>
 <body><header><h1>高校入試 1日1題</h1><div class="sub">数学｜小問集合・関数・確率・文章題・規則性・空間図形・平面図形</div></header>
-<nav><a href="index.html?v=202612212106" class="">ホーム</a><a href="basics.html?v=202612212106" class="">小問集合</a><a href="function.html?v=202612212106" class="">関数</a><a href="probability.html?v=202612212106" class="current">確率</a><a href="word.html?v=202612212106" class="">文章題・規則性</a><a href="space.html?v=202612212106" class="">空間図形</a><a href="geometry.html?v=202612212106" class="">平面図形</a></nav>
-<main><div class="card"><h2 class="genre">確率<span class="date">12月22日の問題</span></h2>
+<nav><a href="index.html?v=202612232105" class="">ホーム</a><a href="basics.html?v=202612232105" class="">小問集合</a><a href="function.html?v=202612232105" class="">関数</a><a href="probability.html?v=202612232105" class="current">確率</a><a href="word.html?v=202612232105" class="">文章題・規則性</a><a href="space.html?v=202612232105" class="">空間図形</a><a href="geometry.html?v=202612232105" class="">平面図形</a></nav>
+<main><div class="card"><h2 class="genre">確率<span class="date">12月24日の問題</span></h2>
+<div class="src">オリジナル（大分県公立入試形式）</div>
+<div class="statement">$1$個のさいころを$3$回投げ、$1$回目、$2$回目、$3$回目に出た目の数をそれぞれ $a$、$b$、$c$ とする。次の問いに答えなさい。</div>
+<div class="subq"><span class="label">(1)</span> $a$、$b$、$c$ がすべて異なる数となる確率を求めなさい。
+<details><summary>(1) ヒント</summary><div>目の出方は全部で $6\times 6\times 6=216$通りである。$a$、$b$、$c$ の順に、選べる目の数を数える。</div></details>
+<details><summary>(1) 解答</summary><div class="step">目の出方は全部で $6^3=216$通りである。</div><div class="step">$a$ は$6$通り、$b$ は $a$ と異なる$5$通り、$c$ は $a$、$b$ と異なる$4$通りであるから、すべて異なるのは $6\times 5\times 4=120$通りである。</div><div class="step">よって、確率は $\frac{120}{216}=\frac{5}{9}$ である。</div><div class="final">答え：$\frac{5}{9}$</div></details>
+</div>
+<div class="subq"><span class="label">(2)</span> $a$、$b$、$c$ のうち、ちょうど$2$つが同じ数となる確率を求めなさい。
+<details><summary>(2) ヒント</summary><div>同じになる目の数、異なる目の数、異なる目が出る回を順に決める。</div></details>
+<details><summary>(2) 解答</summary><div class="step">同じになる目の数は$6$通り、異なる目の数は残りの$5$通りである。</div><div class="step">異なる目が出るのは$1$回目、$2$回目、$3$回目の$3$通りであるから、ちょうど$2$つが同じになるのは $6\times 5\times 3=90$通りである。</div><div class="step">よって、確率は $\frac{90}{216}=\frac{5}{12}$ である。</div><div class="final">答え：$\frac{5}{12}$</div></details>
+</div>
+<div class="subq"><span class="label">(3)</span> $a<b<c$ となる確率を求めなさい。
+<details><summary>(3) ヒント</summary><div>異なる$3$つの目の数を選ぶと、小さい順に並ぶ出方はそのうち$1$通りだけである。</div></details>
+<details><summary>(3) 解答</summary><div class="step">$a<b<c$ となるためには、$a$、$b$、$c$ がすべて異なっていなければならない。</div><div class="step">異なる$3$つの目の数の選び方は、$(1)$ の$120$通りを、$3$つの数の並べ方の$6$通りで割って、$120\div 6=20$通りである。</div><div class="step">選んだ$3$つの数は小さい順に$1$通りに並ぶから、$a<b<c$ となるのは$20$通りで、確率は $\frac{20}{216}=\frac{5}{54}$ である。</div><div class="final">答え：$\frac{5}{54}$</div></details>
+</div>
+</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月23日</summary><div class="card"><h2 class="genre">確率<span class="date">12月23日の問題</span></h2>
+<div class="src">オリジナル（大分県公立入試形式）</div>
+<div class="statement">袋 $A$ には $1$、$2$、$3$ の数が$1$つずつ書かれた$3$枚のカードが、袋 $B$ には $2$、$3$、$4$、$5$ の数が$1$つずつ書かれた$4$枚のカードが入っている。袋 $A$ と袋 $B$ からそれぞれ$1$枚ずつカードを取り出し、袋 $A$ のカードの数を $a$、袋 $B$ のカードの数を $b$ とする。次の問いに答えなさい。</div>
+<div class="subq"><span class="label">(1)</span> $a+b=6$ となる確率を求めなさい。
+<details><summary>(1) ヒント</summary><div>取り出し方は全部で $3\times 4=12$通りである。$a$ の値ごとに $b$ を決める。</div></details>
+<details><summary>(1) 解答</summary><div class="step">取り出し方は全部で $3\times 4=12$通りである。</div><div class="step">$a+b=6$ となるのは $(a,b)=(1,5),(2,4),(3,3)$ の$3$通りであるから、確率は $\frac{3}{12}=\frac{1}{4}$ である。</div><div class="final">答え：$\frac{1}{4}$</div></details>
+</div>
+<div class="subq"><span class="label">(2)</span> 積 $ab$ が偶数となる確率を求めなさい。
+<details><summary>(2) ヒント</summary><div>積 $ab$ が奇数になるのは、$a$ と $b$ がともに奇数のときだけである。</div></details>
+<details><summary>(2) 解答</summary><div class="step">積 $ab$ が奇数になるのは $a$、$b$ がともに奇数のときで、$a$ は$1$、$3$の$2$通り、$b$ は$3$、$5$の$2$通りであるから、$2\times 2=4$通りである。</div><div class="step">よって、積 $ab$ が偶数になるのは $12-4=8$通りで、確率は $\frac{8}{12}=\frac{2}{3}$ である。</div><div class="final">答え：$\frac{2}{3}$</div></details>
+</div>
+<div class="subq"><span class="label">(3)</span> $a<b$ であり、しかも $a+b$ が奇数となる確率を求めなさい。
+<details><summary>(3) ヒント</summary><div>$a$ の値ごとに、$a$ より大きく、$a$ との和が奇数になる $b$ を数える。</div></details>
+<details><summary>(3) 解答</summary><div class="step">$a=1$ のとき $b=2,4$ の$2$通り、$a=2$ のとき $b=3,5$ の$2$通り、$a=3$ のとき $b=4$ の$1$通りである。</div><div class="step">合わせて$5$通りであるから、確率は $\frac{5}{12}$ である。</div><div class="final">答え：$\frac{5}{12}$</div></details>
+</div>
+</div></details>
+<details class="past-date"><summary>12月22日</summary><div class="card"><h2 class="genre">確率<span class="date">12月22日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">$1$個のさいころを$2$回投げ、$1$回目に出た目の数を $a$、$2$回目に出た目の数を $b$ とする。座標平面上に点 $P(a,b)$をとるとき、次の問いに答えなさい。</div>
 <div class="subq"><span class="label">(1)</span> 点 $P$ が直線 $y=2x$ 上にある確率を求めなさい。
@@ -75,7 +106,8 @@ table.data th{background:#eef2fb}
 <details><summary>(3) ヒント</summary><div>傾きが$1$より大きいことは $b>a$ と同じである。$a$ の値ごとに $b$ の範囲を数える。</div></details>
 <details><summary>(3) 解答</summary><div class="step">直線 $OP$ の傾きは $b/a$ であるから、傾きが$1$より大きいのは $b>a$ のときである。</div><div class="step">$a+b\le 8$ と合わせると、$a=1$ のとき $b=2,3,4,5,6$ の$5$通り、$a=2$ のとき $b=3,4,5,6$ の$4$通り、$a=3$ のとき $b=4,5$ の$2$通りで、$a\ge 4$ では条件を満たす $b$ はない。</div><div class="step">合わせて$11$通りであるから、確率は $\frac{11}{36}$ である。</div><div class="final">答え：$\frac{11}{36}$</div></details>
 </div>
-</div><details class="past"><summary>過去の問題</summary><details class="past-date"><summary>12月21日</summary><div class="card"><h2 class="genre">確率<span class="date">12月21日の問題</span></h2>
+</div></details>
+<details class="past-date"><summary>12月21日</summary><div class="card"><h2 class="genre">確率<span class="date">12月21日の問題</span></h2>
 <div class="src">オリジナル（大分県公立入試形式）</div>
 <div class="statement">$A$、$B$、$C$、$D$、$E$ の$5$人が横一列に並ぶ。並び方はすべて同様に確からしいものとして、次の問いに答えなさい。</div>
 <div class="subq"><span class="label">(1)</span> $A$ と $B$ が隣り合う確率を求めなさい。
